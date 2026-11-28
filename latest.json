@@ -1,8 +1,18 @@
 {
-  "version": "3.2",
-  "notes": "Data recovery fix for Mac, Polar-ready licensing",
+  "version": "3.3",
+  "notes": "Secure erase with certificates, Error logs explained, one-click updates, new Mac look",
   "downloads": {
     "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
     "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg"
+  },
+  "files": {
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.3.0/RigCheck-mac.dmg",
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.3.0/RigCheck-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.3.0/RigCheck-windows.exe"
+  },
+  "sha256": {
+    "mac": "1affa0e6ffeb70f4cd776f3633b5af92537d0ab86b2332948d8bbb6b543fb885",
+    "windows_setup": "37a66d1e685801568b5d84840ad0e7f77a82c6443d434c2e429b2fcd8e255491",
+    "windows_portable": "dd3ca60b389cb6f5766fb0d4610a5e6e919d8b27cf16ba4aa05a33a93f30e06e"
   }
 }
