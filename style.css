@@ -84,7 +84,9 @@ a.soon:not([href]){pointer-events:none;opacity:.6}
 /* download */
 .dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .dl .card{display:flex;flex-direction:column;gap:10px}
-.dl .os{font:600 20px var(--serif)} .dl .meta{color:var(--muted);font-size:14px;flex:1}
+.dl .os{font:600 20px var(--serif)}
+.dl .card.mine{border:2px solid var(--gold);box-shadow:var(--shadow)}
+.dl .card.mine .os::after{content:"  · your computer";font:600 13px var(--sans);color:var(--ink)} .dl .meta{color:var(--muted);font-size:14px;flex:1}
 .badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--line);color:var(--muted);vertical-align:middle;margin-left:6px}
 /* faq */
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}

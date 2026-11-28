@@ -6,7 +6,6 @@ window.RC = {
     windowsSetup:    "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",   // e.g. https://github.com/<user>/rigcheck/releases/latest/download/RigCheck-Setup.exe
     windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-windows.exe",   // .../RigCheck-windows.exe
     mac:             "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg",   // .../RigCheck-mac.dmg
-    linux:           "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-linux-x86_64.AppImage",   // .../RigCheck-linux-x86_64.AppImage
   },
   // checkout links from Polar (live). Empty = the Buy buttons show "Coming soon".
   checkout: { personal: "", pro: "", technician: "" },
@@ -30,6 +29,14 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   if (!Object.values(RC.checkout).some(Boolean))
     document.querySelectorAll("[data-buynote]").forEach(e => e.textContent = "Online checkout opens soon. Every Pro feature is free for 14 days in the app - no card needed.");
+  // offer the right file for the visitor's computer
+  const ua = navigator.userAgent, os = /Windows/i.test(ua) ? "windows" : /Mac OS X|Macintosh/i.test(ua) && !/iPhone|iPad/.test(ua) ? "mac" : null;
+  const main = { windows: ["windowsSetup", "Download for Windows"], mac: ["mac", "Download for Mac"] }[os];
+  document.querySelectorAll("[data-main-dl]").forEach(a => {
+    if (main && RC.download[main[0]]) { a.href = RC.download[main[0]]; a.textContent = main[1]; }
+    else a.href = "#download";
+  });
+  if (os) document.querySelectorAll(`[data-os="${os}"]`).forEach(c => c.classList.add("mine"));
   document.querySelectorAll("[data-ver]").forEach(e => e.textContent = RC.version);
   document.querySelectorAll("[data-year]").forEach(e => e.textContent = new Date().getFullYear());
 });

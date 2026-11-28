@@ -3,7 +3,6 @@
   "notes": "Data recovery fix for Mac, Polar-ready licensing",
   "downloads": {
     "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg",
-    "linux": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-linux-x86_64.AppImage"
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg"
   }
 }
