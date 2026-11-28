@@ -1,0 +1,35 @@
+// RigCheck website settings - edit these, nothing else needs to change.
+window.RC = {
+  version: "3.2",
+  // where the installers are downloaded from (public releases)
+  download: {
+    windowsSetup:    "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",   // e.g. https://github.com/<user>/rigcheck/releases/latest/download/RigCheck-Setup.exe
+    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-windows.exe",   // .../RigCheck-windows.exe
+    mac:             "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg",   // .../RigCheck-mac.dmg
+    linux:           "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-linux-x86_64.AppImage",   // .../RigCheck-linux-x86_64.AppImage
+  },
+  // checkout links from Polar (live). Empty = the Buy buttons show "Coming soon".
+  checkout: { personal: "", pro: "", technician: "" },
+  supportEmail: "",          // e.g. support@rigcheck.app
+};
+
+// fill links on the page; anything not set yet shows "Coming soon"
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("[data-dl]").forEach(a => {
+    const u = RC.download[a.dataset.dl];
+    if (u) a.href = u; else { a.removeAttribute("href"); a.classList.add("soon"); a.textContent = "Coming soon"; }
+  });
+  document.querySelectorAll("[data-buy]").forEach(a => {
+    const u = RC.checkout[a.dataset.buy];
+    if (u) a.href = u;
+    else { a.href = "#download"; a.textContent = "Coming soon - try it free"; a.classList.add("soon"); a.title = "Online checkout opens soon. Download RigCheck and start the 14-day Pro trial."; }
+  });
+  document.querySelectorAll("[data-email]").forEach(a => {
+    if (RC.supportEmail) { a.href = "mailto:" + RC.supportEmail; if (!a.textContent.trim()) a.textContent = RC.supportEmail; }
+    else a.replaceWith(document.createTextNode(a.dataset.fallback || "the contact form"));
+  });
+  if (!Object.values(RC.checkout).some(Boolean))
+    document.querySelectorAll("[data-buynote]").forEach(e => e.textContent = "Online checkout opens soon. Every Pro feature is free for 14 days in the app - no card needed.");
+  document.querySelectorAll("[data-ver]").forEach(e => e.textContent = RC.version);
+  document.querySelectorAll("[data-year]").forEach(e => e.textContent = new Date().getFullYear());
+});
