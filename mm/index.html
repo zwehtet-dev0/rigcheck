@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RigCheck Pro - KPay ဖြင့် ဝယ်ယူရန်</title>
+<meta name="description" content="RigCheck Pro ကို KPay နဲ့ ဝယ်ယူပါ။ ငွေလွှဲ၊ slip တင်ပြီး license key ကို email နဲ့ ရယူပါ။">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"><script src="../config.js"></script>
+<style>
+body{font-family:"Noto Sans Myanmar",var(--sans,system-ui),sans-serif;line-height:1.75}
+h1,h2,h3{font-family:"Noto Sans Myanmar",var(--serif),serif;line-height:1.5}
+.mmhero{padding:64px 0 28px;text-align:center}
+.mmhero h1{font-size:clamp(28px,4.6vw,46px);margin:0 0 12px}
+.mmhero p{color:var(--muted);font-size:17px;max-width:680px;margin:0 auto}
+.mm-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:30px 0 8px}
+.mm-step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.mm-step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--on);margin-bottom:8px}
+.plan.pick{cursor:pointer;transition:transform .2s,box-shadow .2s}
+.plan.pick:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.plan.pick.sel{border:2px solid var(--gold);box-shadow:0 0 0 4px rgba(224,188,102,.25)}
+.plan .price small{font-size:14px}
+.pay{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;margin-top:26px;align-items:start}
+@media (max-width:860px){.pay{grid-template-columns:1fr}}
+.kpay{background:linear-gradient(160deg,#0b4ea2,#0a3f86);color:#fff;border-radius:20px;padding:24px;box-shadow:var(--shadow)}
+.kpay h3{color:#fff;margin:0 0 4px}.kpay .lbl{opacity:.75;font-size:13px;margin-top:14px}
+.kpay .val{font-size:22px;font-weight:700;letter-spacing:.3px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.kpay .amt{font-size:30px}
+.kpay button{all:unset;cursor:pointer;font-size:12px;font-weight:600;background:rgba(255,255,255,.16);border-radius:8px;padding:3px 10px}
+.kpay .tip{background:rgba(255,255,255,.12);border-radius:12px;padding:10px 12px;margin-top:16px;font-size:14px}
+form.card{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+label small{font-weight:400;color:var(--muted);font-size:13px}
+input[type=text],input[type=email],input[type=tel]{font:inherit;padding:11px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--bg);color:var(--text);min-width:0}
+input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(224,188,102,.25)}
+.drop{border:2px dashed var(--line2);border-radius:14px;padding:18px;text-align:center;cursor:pointer;color:var(--muted);background:var(--bg)}
+.drop.has{border-style:solid;border-color:var(--gold)}
+.drop img{max-height:220px;max-width:100%;border-radius:10px;display:block;margin:0 auto 8px}
+.msg{border-radius:12px;padding:12px 14px;font-weight:600}
+.msg.ok{background:rgba(47,154,98,.12);color:#2f9a62}.msg.bad{background:rgba(200,66,63,.1);color:#c8423f}
+.hp{position:absolute;left:-5000px}
+.done{text-align:center;padding:30px 18px}
+.done .big{font-size:46px}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="../index.html"><img src="../img/icon.png" alt=""><span>Rig<em>Check</em></span></a>
+  <nav class="links"><a href="#plans">ဈေးနှုန်း</a><a href="#pay">ဝယ်ယူရန်</a><a href="../index.html" lang="en">English</a></nav>
+  <a class="btn primary" href="../index.html#download">Download (အခမဲ့)</a></div></header>
+
+<main>
+<section class="mmhero"><div class="wrap">
+  <h1>RigCheck Pro ကို <span style="color:var(--gold)">KPay</span> နဲ့ ဝယ်ယူပါ</h1>
+  <p>ငွေလွှဲပြီး slip တင်လိုက်ရုံပါပဲ။ စစ်ဆေးပြီးတာနဲ့ License key ကို သင့် email ထဲ အလိုအလျောက် ပို့ပေးပါမယ်။</p>
+  <div class="mm-steps">
+    <div class="mm-step"><b>၁</b><div><strong>Plan ရွေးပါ</strong><br><span class="muted">Personal, Pro သို့မဟုတ် Technician</span></div></div>
+    <div class="mm-step"><b>၂</b><div><strong>KPay နဲ့ ငွေလွှဲပါ</strong><br><span class="muted">ပြထားတဲ့ နံပါတ်ကို ငွေပမာဏ အတိအကျ</span></div></div>
+    <div class="mm-step"><b>၃</b><div><strong>Transaction ID + Slip တင်ပါ</strong><br><span class="muted">KPay ပြေစာ screenshot</span></div></div>
+    <div class="mm-step"><b>၄</b><div><strong>Email ထဲ Key ရောက်လာမယ်</strong><br><span class="muted">များသောအားဖြင့် နာရီပိုင်းအတွင်း</span></div></div>
+  </div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <div class="plans" id="planList">
+    <div class="plan pick" data-plan="personal"><h3>Personal</h3><div class="price"><span data-price="personal"></span> <small>ကျပ် · တစ်ခါပေး</small></div><div class="who">ကွန်ပျူတာ ၁ လုံး · တစ်သက်တာ</div><ul>
+      <li>Watermark မပါတဲ့ PDF report</li><li>GPU stress test</li><li>Error logs - crash, blue screen ရှင်းပြချက်</li><li>Data recovery အကန့်အသတ်မရှိ</li><li>History အကန့်အသတ်မရှိ</li></ul>
+      <span class="btn">ရွေးမယ်</span></div>
+    <div class="plan pick best" data-plan="pro"><span class="tag">ဆိုင်တွေ အကြိုက်ဆုံး</span><h3>Pro</h3><div class="price"><span data-price="pro"></span> <small>ကျပ် · ၁ နှစ်</small></div><div class="who">ကွန်ပျူတာ ပြင်ဆိုင်၊ အရောင်းဆိုင်များအတွက်</div><ul>
+      <li>Personal ပါတာ အကုန်</li><li><b>Report နဲ့ Certificate တိုင်းမှာ ဆိုင်နာမည်</b></li><li><b>QR code + report code</b></li><li>Secure erase + Erasure certificate</li><li>Excel export</li></ul>
+      <span class="btn primary">ရွေးမယ်</span></div>
+    <div class="plan pick" data-plan="technician"><h3>Technician</h3><div class="price"><span data-price="technician"></span> <small>ကျပ် · ၁ နှစ်</small></div><div class="who">ကွန်ပျူတာ ၁၀ လုံးအထိ · IT service အဖွဲ့များ</div><ul>
+      <li>Pro ပါတာ အကုန်</li><li>ကွန်ပျူတာ ၁၀ လုံးမှာ သုံးနိုင်</li><li>ဦးစားပေး support</li></ul>
+      <span class="btn">ရွေးမယ်</span></div>
+  </div>
+  <p class="note">မဝယ်ခင် စမ်းကြည့်ချင်ရင် - App ထဲမှာ Pro feature အားလုံးကို <b>၁၄ ရက် အခမဲ့</b> စမ်းသုံးလို့ရပါတယ်။</p>
+</div></section>
+
+<section id="pay"><div class="wrap">
+  <div class="pay">
+    <div class="kpay">
+      <h3>KPay နဲ့ ငွေလွှဲရန်</h3>
+      <div class="lbl">အကောင့်နာမည်</div><div class="val" id="kName">—</div>
+      <div class="lbl">KPay ဖုန်းနံပါတ်</div><div class="val"><span id="kPhone">—</span><button type="button" id="cpPhone">Copy</button></div>
+      <div class="lbl">ငွေပမာဏ (<span id="kPlan">Pro</span>)</div><div class="val amt"><span id="kAmt">—</span> ကျပ်</div>
+      <div class="tip">⚠️ ငွေပမာဏ <b>အတိအကျ</b> လွှဲပေးပါ။ Notes မှာ ဘာမှ ရေးစရာ မလိုပါ။ လွှဲပြီးရင် ပြေစာ (receipt) ကို screenshot ရိုက်ထားပါ။</div>
+    </div>
+
+    <form class="card" id="form" novalidate>
+      <h3 style="margin:0">ငွေလွှဲပြီးပြီဆိုရင် ဒီမှာ ဖြည့်ပါ</h3>
+      <label>License ပေါ်မှာ ပြမယ့် နာမည် / ဆိုင်နာမည်
+        <input type="text" id="fName" maxlength="40" placeholder="ဥပမာ  Golden PC Service" required>
+        <small>English လို ရေးပေးပါ - App နဲ့ PDF report ပေါ်မှာ ဒီအတိုင်း ပေါ်ပါမယ်။</small></label>
+      <label>Email <input type="email" id="fEmail" placeholder="you@gmail.com" required><small>License key ကို ဒီ email ကို ပို့ပေးပါမယ်။</small></label>
+      <label>ဖုန်းနံပါတ် <input type="tel" id="fPhone" placeholder="09 ..."><small>ပြဿနာရှိရင် ဆက်သွယ်ဖို့ (မထည့်လည်း ရပါတယ်)</small></label>
+      <label>KPay Transaction ID <input type="text" id="fTx" placeholder="ဥပမာ  01003984021770474442" required inputmode="numeric"><small>KPay ပြေစာပေါ်က Transaction No. ကို ထည့်ပါ။</small></label>
+      <div><div style="font-weight:600;margin-bottom:6px">ငွေလွှဲပြေစာ (Slip)</div>
+        <div class="drop" id="drop"><div id="dropTxt">📎 Screenshot ရွေးရန် နှိပ်ပါ</div></div>
+        <input type="file" id="fSlip" accept="image/*" hidden></div>
+      <input class="hp" type="text" id="website" tabindex="-1" autocomplete="off">
+      <div id="fMsg"></div>
+      <button class="btn primary big" id="fGo" type="submit">တင်ပြမယ်</button>
+      <p class="muted" style="margin:0;font-size:13px">ပေးပို့ခြင်းဖြင့် <a href="../terms.html">Terms</a> နဲ့ <a href="../privacy.html">Privacy</a> ကို သဘောတူပါတယ်။ Slip ကို ငွေလွှဲမှု စစ်ဆေးဖို့အတွက်သာ သုံးပါတယ်။</p>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>© RigCheck · developed by Zwe Htet Aung (Ko ZHA)</span><div class="right"><a href="../index.html">English site</a><a href="../install.html">Install guide</a></div></div></footer>
+
+<script>
+(() => {
+  const M = RC.mm || {}, P = M.prices || {}, $ = s => document.querySelector(s);
+  const ks = n => String(n || 0).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  const NAMES = {personal:'Personal', pro:'Pro', technician:'Technician'};
+  document.querySelectorAll('[data-price]').forEach(e => e.textContent = ks(P[e.dataset.price]));
+  $('#kName').textContent = M.kpayName || '—'; $('#kPhone').textContent = M.kpayPhone || '—';
+  let plan = (location.hash.match(/plan=(\w+)/) || [])[1] || 'pro', slip = null;
+  const pick = p => { plan = P[p] ? p : 'pro'; document.querySelectorAll('.plan.pick').forEach(c => c.classList.toggle('sel', c.dataset.plan === plan));
+    $('#kPlan').textContent = NAMES[plan]; $('#kAmt').textContent = ks(P[plan]); };
+  pick(plan);
+  document.querySelectorAll('.plan.pick').forEach(c => c.onclick = () => { pick(c.dataset.plan); $('#pay').scrollIntoView({behavior:'smooth'}); });
+  $('#cpPhone').onclick = () => { navigator.clipboard?.writeText((M.kpayPhone||'').replace(/\s/g,'')); $('#cpPhone').textContent = 'Copied'; };
+
+  const ready = !!(M.orderApi && M.kpayPhone);
+  const msg = (t, ok) => $('#fMsg').innerHTML = t ? `<div class="msg ${ok?'ok':'bad'}">${t}</div>` : '';
+  if (!ready) { $('#fGo').disabled = true; $('#fGo').textContent = 'မကြာခင် ဖွင့်ပါမယ်'; msg('KPay နဲ့ ဝယ်ယူခြင်းကို မကြာခင် ဖွင့်ပါမယ်။ ယခု App ထဲမှာ Pro ကို ၁၄ ရက် အခမဲ့ စမ်းသုံးနိုင်ပါတယ်။'); }
+
+  // slip: shrink big photos so they upload fast on mobile data
+  $('#drop').onclick = () => $('#fSlip').click();
+  $('#fSlip').onchange = async () => {
+    const f = $('#fSlip').files[0]; if (!f) return;
+    try { slip = await shrink(f); } catch (e) { slip = f.size < 4.5e6 ? await asDataUrl(f) : null; }
+    if (!slip) { msg('ပုံ ကြီးလွန်းပါတယ် - screenshot အသေးကို ရွေးပါ။'); return; }
+    $('#drop').classList.add('has'); $('#dropTxt').innerHTML = `<img src="${slip}" alt="">${f.name.replace(/[<>&]/g,'')} · ပြောင်းရန် နှိပ်ပါ`; msg('');
+  };
+  const asDataUrl = f => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = no; r.readAsDataURL(f); });
+  async function shrink(f){
+    const img = new Image(); img.src = await asDataUrl(f); await img.decode();
+    const s = Math.min(1, 1600 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+    c.width = Math.round(img.width * s); c.height = Math.round(img.height * s); c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', .85);
+  }
+
+  const ERR = {name:'နာမည် ထည့်ပေးပါ။', email:'Email မှန်အောင် ထည့်ပေးပါ။', txid:'Transaction ID မှန်အောင် ထည့်ပေးပါ (ဂဏန်း ၆ လုံးအထက်)။', slip:'ငွေလွှဲ slip ပုံ တင်ပေးပါ။',
+    slip_size:'ပုံ ကြီးလွန်းပါတယ်။', duplicate:'ဒီ Transaction ID နဲ့ order တင်ပြီးသားပါ။ Email ကို စစ်ကြည့်ပါ။', plan:'Plan ရွေးပေးပါ။', server:'Server မှာ ပြဿနာ ရှိနေပါတယ်။ ခဏနေ ပြန်ကြိုးစားပါ။'};
+  $('#form').onsubmit = async e => {
+    e.preventDefault(); if (!ready) return;
+    const d = {name: $('#fName').value.trim(), email: $('#fEmail').value.trim(), phone: $('#fPhone').value.trim(), plan,
+               txid: $('#fTx').value.replace(/\s+/g,''), slip, website: $('#website').value};
+    if (!d.name) return msg(ERR.name); if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) return msg(ERR.email);
+    if (!/^[0-9A-Za-z-]{6,40}$/.test(d.txid)) return msg(ERR.txid); if (!slip) return msg(ERR.slip);
+    const b = $('#fGo'); b.disabled = true; b.textContent = 'ပို့နေပါတယ်…'; msg('');
+    try {
+      const r = await fetch(M.orderApi, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(d)}).then(r => r.json());
+      if (!r.ok) throw new Error(ERR[r.error] || ERR.server);
+      $('#form').innerHTML = `<div class="done"><div class="big">✅</div><h3>လက်ခံရရှိပါပြီ</h3><p>Order နံပါတ် <b>${r.id}</b><br>ငွေလွှဲမှုကို စစ်ဆေးပြီးတာနဲ့ License key ကို <b>${d.email.replace(/[<>&]/g,'')}</b> ကို ပို့ပေးပါမယ်။<br>Spam / Promotions folder ကိုပါ စစ်ကြည့်ပေးပါ။</p>
+        <a class="btn" href="../index.html#download">RigCheck download လုပ်ရန်</a></div>`;
+    } catch (err) { msg(err.message || ERR.server); b.disabled = false; b.textContent = 'တင်ပြမယ်'; }
+  };
+})();
+</script>
+</body>
+</html>
