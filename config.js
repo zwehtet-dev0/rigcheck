@@ -1,6 +1,6 @@
 // RigCheck website settings - edit these, nothing else needs to change.
 window.RC = {
-  version: "3.4.1",
+  version: "3.4.2",
   // where the installers are downloaded from (public releases)
   download: {
     windowsSetup:    "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",   // e.g. https://github.com/<user>/rigcheck/releases/latest/download/RigCheck-Setup.exe
