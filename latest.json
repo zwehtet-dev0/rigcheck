@@ -1,18 +1,18 @@
 {
-  "version": "3.4.3",
-  "notes": "Fixes Windows in-app updates",
+  "version": "3.5.0",
+  "notes": "Used laptop check and a simpler sidebar with search",
   "downloads": {
     "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
     "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg"
   },
   "files": {
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.3/RigCheck-mac.dmg",
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.3/RigCheck-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.3/RigCheck-windows.exe"
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.5.0/RigCheck-mac.dmg",
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.5.0/RigCheck-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.5.0/RigCheck-windows.exe"
   },
   "sha256": {
-    "mac": "b4e7ee589121177f59de4a04196090dc2d9d00447785828b466eb2bf4c6d968d",
-    "windows_setup": "c803781b91008b176ea2096566bab78da5ece71dcc4a82c6e75eddb03b060729",
-    "windows_portable": "65bb55f0588fac907978dd882b28054cb090561450cc2d508850b2589a68cc2e"
+    "mac": "c4ca787f384d8529a1c1f85704468e8f57e184d10927170e6e3df31bf11ffdc7",
+    "windows_setup": "0a506d0965f6df474718dff250601b220752b99b53f3d8b449e48b72e3bc4c4c",
+    "windows_portable": "3e416ab50e1dc186d255c783e873b25b2b030be9f9a04201812eb14267468b50"
   }
 }
