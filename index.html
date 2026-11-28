@@ -3,115 +3,164 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RigCheck - PC inspection, health reports & data recovery</title>
-<meta name="description" content="Check any Windows PC or Mac in 2 minutes. Disk health, battery, CPU, GPU, RAM, security and crash history - then hand over a branded health report. Plus data recovery and cleanup. Works offline.">
+<title>RigCheck - PC inspection, health reports, secure erase & data recovery</title>
+<meta name="description" content="Check any Windows PC or Mac in 2 minutes - drives, battery, CPU, GPU, RAM, security and crash history - then hand over a branded health report. Plus secure erase with certificates and data recovery. Works offline.">
 <meta property="og:title" content="RigCheck - know exactly what you're buying or selling">
-<meta property="og:description" content="PC inspection, branded health reports and data recovery in one offline app.">
+<meta property="og:description" content="PC inspection, branded health reports, secure erase and data recovery in one offline app.">
 <meta property="og:image" content="img/app-report.webp">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
+<script>document.documentElement.classList.add("js")</script>
 <script src="config.js"></script>
+<script src="motion.js" defer></script>
 </head>
 <body>
+<div class="progress"></div>
 
 <header class="nav"><div class="wrap">
   <a class="brand" href="#"><img src="img/icon.png" alt=""><span>Rig<em>Check</em></span></a>
-  <nav class="links"><a href="#features">Features</a><a href="#shops">For shops</a><a href="#recovery">Data recovery</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+  <nav class="links"><a href="#tour">Tour</a><a href="#features">Features</a><a href="#shops">For shops</a><a href="#erase">Secure erase</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
   <a class="btn primary" href="#download">Download free</a>
 </div></header>
 
 <main>
-<section class="hero"><div class="wrap">
-  <div class="pill"><b>New in <span data-ver>3.0</span></b> · Data recovery, GPU stress test & branded reports</div>
-  <h1>Know exactly what you're<br><span class="gold">buying - or selling.</span></h1>
-  <p class="lead">RigCheck inspects a computer in about two minutes - drives, battery, CPU, memory, GPU, security and crash history - and turns it into a health report your customers can trust.</p>
-  <div class="cta"><a class="btn primary big" data-main-dl href="#download">Download free</a><a class="btn big" href="#pricing">See Pro plans</a></div>
-  <div class="os">Windows 10 / 11 · macOS (beta) · No account needed · <a href="#download">All downloads</a></div>
-  <div class="shot"><img src="img/app-report.webp" alt="RigCheck health report with score, checks and a one-click full checkup" width="1600" height="1012"></div>
-  <div class="trust"><span>Works 100% offline</span><span>No data leaves the computer</span><span>Portable - no install needed</span><span>Free version, no time limit</span></div>
+<section class="hero2">
+  <div class="orb a"></div><div class="orb b"></div>
+  <div class="wrap" style="position:relative">
+    <div class="pill" style="opacity:0;animation:fadeUp .8s .05s forwards"><b>Coming soon</b> · Secure erase with certificates</div>
+    <h1><span data-split>Know exactly what you're</span><br><span class="gold" data-split data-start="4">buying - or selling.</span></h1>
+    <p class="lead">RigCheck inspects a computer in about two minutes - drives, battery, CPU, GPU, memory, security and crash history - and turns it into a health report your customers can trust.</p>
+    <div class="cta"><a class="btn primary big" data-main-dl href="#download">Download free</a><a class="btn big" href="#tour">See how it works ↓</a></div>
+    <div class="osline">Windows 10 / 11 · macOS · Works offline · No account needed</div>
+    <div class="stage"><div class="tilt glint"><img src="img/app-report.webp" alt="RigCheck health report" width="1600" height="1012"></div></div>
+  </div>
+  <div class="marquee"><div class="track">
+    <span>S.M.A.R.T. drive health</span><span>Battery wear</span><span>CPU stress test</span><span>GPU stress test</span><span>Memory test</span><span>Crash history</span><span>Secure erase</span><span>Data recovery</span><span>Branded PDF reports</span><span>Speed test</span><span>Junk cleaner</span><span>Uninstaller</span>
+    <span>S.M.A.R.T. drive health</span><span>Battery wear</span><span>CPU stress test</span><span>GPU stress test</span><span>Memory test</span><span>Crash history</span><span>Secure erase</span><span>Data recovery</span><span>Branded PDF reports</span><span>Speed test</span><span>Junk cleaner</span><span>Uninstaller</span>
+  </div></div>
+</section>
+
+<section><div class="wrap stats" data-stagger>
+  <div class="stat"><b data-count="30" data-suffix="+">0</b><span>checks in one app</span></div>
+  <div class="stat"><b data-count="2" data-suffix=" min">0</b><span>for a full checkup</span></div>
+  <div class="stat"><b data-count="100" data-suffix="%">0</b><span>offline - nothing uploaded</span></div>
+  <div class="stat"><b data-count="14" data-suffix=" days">0</b><span>free Pro trial - no card</span></div>
 </div></section>
 
-<section id="features" class="alt"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">Everything in one app</span><h2>30+ checks. One click. One score.</h2>
-    <p>Stop juggling five different utilities. RigCheck runs the tests technicians actually use and explains the result in plain words.</p></div>
-  <div class="grid g3">
-    <div class="card feat"><div class="ic">💽</div><h3>Drive health (S.M.A.R.T.)</h3><p>Life left, temperature, power-on hours and reallocated sectors for SSDs and hard disks - CrystalDiskInfo-style.</p></div>
-    <div class="card feat"><div class="ic">🔋</div><h3>Battery wear</h3><p>Real capacity vs. original, charge cycles and a clear verdict - the number sellers don't tell you.</p></div>
-    <div class="card feat"><div class="ic">🔥</div><h3>CPU & GPU stress tests</h3><p>Full load for 30 s - 2 min. Catches overheating, thermal throttling, driver crashes and graphics glitches.</p></div>
-    <div class="card feat"><div class="ic">🧠</div><h3>Memory test</h3><p>Writes and verifies bit patterns across RAM to find faulty memory before it corrupts files.</p></div>
-    <div class="card feat"><div class="ic">🛡️</div><h3>Security & crash history</h3><p>Antivirus, firewall, BitLocker / FileVault, Secure Boot, TPM - plus blue screens and sudden shutdowns from the last 90 days.</p></div>
-    <div class="card feat"><div class="ic">⌨️</div><h3>Hands-on tests</h3><p>Keyboard, dead-pixel screen test, webcam, microphone, speakers (left/right), mouse and touchpad, USB ports.</p></div>
-    <div class="card feat"><div class="ic">📶</div><h3>Network</h3><p>Speed test, connection stability (packet loss & jitter), Wi-Fi signal, traceroute, port check, DNS and IP lookup.</p></div>
-    <div class="card feat"><div class="ic">🧹</div><h3>Clean & speed up</h3><p>Junk cleaner, app uninstaller with leftovers, startup apps, disk space map and process manager.</p></div>
-    <div class="card feat"><div class="ic">♻️</div><h3>Data recovery</h3><p>Bring back deleted photos, videos and documents from USB sticks, SD cards and hard disks.</p></div>
+<section id="tour" class="alt"><div class="wrap">
+  <div class="sec-head rv"><span class="eyebrow">How it works</span><h2>From "is this PC OK?" to a signed report.</h2></div>
+  <div class="story">
+    <div class="pin"><div class="screen">
+      <img class="on" src="img/app-overview.webp" alt="Live overview" loading="lazy">
+      <img src="img/app-security.webp" alt="Security and stability" loading="lazy">
+      <img src="img/app-report.webp" alt="Health report" loading="lazy">
+      <img src="img/app-recovery.webp" alt="Data recovery" loading="lazy">
+    </div></div>
+    <div class="steps2" style="position:relative">
+      <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="step2 on"><div class="num">01 · SEE</div><h3>Everything about the machine, live.</h3><p>Processor, memory, drives, battery, graphics and network - the moment you open RigCheck. No setup, no account, no internet needed.</p></div>
+      <div class="step2"><div class="num">02 · CHECK</div><h3>Find what sellers don't tell you.</h3><p>S.M.A.R.T. drive health, battery wear, CPU and GPU stress tests, memory test - plus antivirus, encryption and every blue screen or crash from the last 90 days.</p></div>
+      <div class="step2"><div class="num">03 · PROVE</div><h3>One score. One report. Your name on it.</h3><p>A full checkup runs every automatic test in about two minutes and turns the result into a PDF with your shop name, a QR code and a report code.</p></div>
+      <div class="step2"><div class="num">04 · RESCUE</div><h3>Deleted photos? Bring them back.</h3><p>Scan USB sticks, SD cards and hard disks for deleted or formatted photos, videos and documents - see thumbnails before you recover.</p></div>
+    </div>
   </div>
 </div></section>
 
-<section id="shops"><div class="wrap grid g2">
-  <div><span class="eyebrow">For refurbishers & repair shops</span><h2>A report that sells the computer for you.</h2>
+<section id="features"><div class="wrap">
+  <div class="sec-head rv"><span class="eyebrow">Everything in one app</span><h2>30+ checks. One click. One score.</h2>
+    <p>Stop juggling five different utilities. RigCheck runs the tests technicians actually use and explains the result in plain words.</p></div>
+  <div class="grid g3" data-stagger>
+    <div class="card feat"><div class="ic">💽</div><h3>Drive health (S.M.A.R.T.)</h3><p>Life left, temperature, power-on hours and reallocated sectors for SSDs and hard disks.</p></div>
+    <div class="card feat"><div class="ic">🔋</div><h3>Battery wear</h3><p>Real capacity vs. original, charge cycles and a clear verdict - the number sellers don't tell you.</p></div>
+    <div class="card feat"><div class="ic">🔥</div><h3>CPU & GPU stress tests</h3><p>Full load for 30 s - 2 min. Catches overheating, throttling, driver crashes and graphics glitches.</p></div>
+    <div class="card feat"><div class="ic">🛡️</div><h3>Security & crash history</h3><p>Antivirus, firewall, BitLocker / FileVault, Secure Boot, TPM - plus blue screens and sudden shutdowns.</p></div>
+    <div class="card feat"><div class="ic">🧹</div><h3>Erase & recover</h3><p>Certified secure erase before you sell, and data recovery when something was deleted by mistake.</p></div>
+    <div class="card feat"><div class="ic">⌨️</div><h3>Hands-on tests</h3><p>Keyboard, dead pixels, webcam, microphone, speakers, mouse, USB ports - plus speed and connection tests.</p></div>
+  </div>
+</div></section>
+
+<section id="shops" class="alt"><div class="wrap grid g2">
+  <div class="rv l"><span class="eyebrow">For refurbishers & repair shops</span><h2>A report that sells the computer for you.</h2>
     <p class="muted" style="font-size:18px;margin-top:14px">Buyers trust numbers, not promises. Give every customer a professional PDF with your shop's name on it.</p>
     <ul class="list">
-      <li><b>Your shop name, phone and website</b> in the report header</li>
-      <li><b>QR code and report code</b> on every PDF</li>
-      <li>Customer name, price, warranty and technician notes</li>
-      <li><b>Report history</b> for every machine you checked - search by serial number</li>
-      <li><b>Excel export</b> for your inventory</li>
-      <li>One-click <b>full checkup</b> - about two minutes per machine</li>
+      <li><b>Your shop name, phone and website</b> on every report</li>
+      <li><b>QR code and report code</b> buyers can check</li>
+      <li>Customer, price, warranty and technician notes</li>
+      <li><b>Report history</b> and <b>Excel export</b> for your inventory</li>
     </ul></div>
-  <div class="pdfs"><figure><img src="img/report-free.webp" alt="Free report with watermark" loading="lazy"><figcaption>Free</figcaption></figure><figure><img src="img/report-pro.webp" alt="Pro report with shop name and QR code" loading="lazy"><figcaption>Pro - your brand</figcaption></figure></div>
+  <div class="fan"><img class="p1" src="img/report-free.webp" alt="Free report" loading="lazy"><img class="p2" src="img/report-pro.webp" alt="Pro report with your shop name" loading="lazy"></div>
+</div></section>
+
+<section id="erase"><div class="wrap grid g2">
+  <div class="erase-art rv z"><img src="img/cert.webp" alt="Data Erasure Certificate" loading="lazy"><div class="scan"></div><div class="badge2">✓ Verified</div></div>
+  <div class="rv r"><span class="eyebrow">Coming in 3.3 · Secure erase</span><h2>Wipe it. Prove it. Sell it.</h2>
+    <p class="muted" style="font-size:18px;margin-top:14px">Before a computer or drive changes hands, erase the old owner's data so it can never be recovered - and hand over a certificate.</p>
+    <ul class="list">
+      <li>NIST SP 800-88 Clear, 2-pass or 3-pass overwrite</li>
+      <li><b>Read-back verification</b> - every certificate tells the truth</li>
+      <li><b>Data Erasure Certificate</b> with serial number, QR code and your company name</li>
+      <li>The system drive is always protected - you type the drive name to confirm</li>
+    </ul></div>
 </div></section>
 
 <section id="recovery" class="alt"><div class="wrap grid g2">
-  <div class="shot" style="margin:0"><img src="img/app-recovery.webp" alt="Data recovery showing found photos and videos" loading="lazy"></div>
-  <div><span class="eyebrow">Data recovery</span><h2>Deleted it? Formatted it? Get it back.</h2>
+  <div class="rv l"><span class="eyebrow">Data recovery</span><h2>Deleted it? Formatted it? Get it back.</h2>
     <p class="muted" style="font-size:18px;margin-top:14px">RigCheck reads the drive sector by sector and finds photos, videos and documents by their file signatures - even after a quick format.</p>
     <ul class="list">
-      <li>JPG, PNG, GIF, HEIC · MP4, MOV, 3GP · PDF, Word, Excel, PowerPoint, ZIP</li>
+      <li>JPG, PNG, HEIC · MP4, MOV · PDF, Word, Excel, PowerPoint</li>
       <li>USB sticks, SD / camera cards and hard disks</li>
       <li><b>Read-only</b> - the drive is never changed</li>
-      <li>See thumbnails before you recover</li>
-      <li>Free: scan, preview and recover 5 files. Pro: recover everything.</li>
+      <li>Free: scan, preview and recover 5 files</li>
     </ul></div>
+  <div class="shot rv r" style="margin:0"><img src="img/app-recovery.webp" alt="Data recovery" loading="lazy"></div>
 </div></section>
 
 <section id="pricing"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">Pricing</span><h2>Start free. Upgrade when it pays for itself.</h2>
-    <p>Every Pro feature is free for 14 days - no card, no account. Prices in USD; tax is added at checkout where required.</p></div>
-  <div class="plans">
+  <div class="sec-head rv"><span class="eyebrow">Pricing</span><h2>Start free. Upgrade when it pays for itself.</h2>
+    <p>Every Pro feature is free for 14 days - no card, no account. Prices in USD; tax added at checkout where required.</p></div>
+  <div class="plans" data-stagger>
     <div class="plan"><h3>Free</h3><div class="price">$0</div><div class="who">For checking your own computer</div><ul>
-      <li>All 30+ checks and the health score</li><li>Full checkup, cleaner, uninstaller</li><li>PDF report with watermark</li><li>History of your last 5 checkups</li><li>Data recovery: scan + 5 files</li><li class="no">Shop branding, QR code</li><li class="no">GPU stress test</li></ul>
+      <li>All 30+ checks and the health score</li><li>Full checkup, cleaner, uninstaller</li><li>PDF report with watermark</li><li>History of your last 5 checkups</li><li>Data recovery: scan + 5 files</li><li class="no">Secure erase & certificates</li><li class="no">Shop branding, QR code</li></ul>
       <a class="btn" href="#download">Download</a></div>
-    <div class="plan"><h3>Personal</h3><div class="price">$19 <small>one-time</small></div><div class="who">1 computer, lifetime - great for a single data rescue</div><ul>
-      <li>Everything in Free</li><li><b>Unlimited data recovery</b></li><li>GPU stress test</li><li>No watermark</li><li>Unlimited history</li><li>Updates for 3.x</li></ul>
+    <div class="plan"><h3>Personal</h3><div class="price">$19 <small>one-time</small></div><div class="who">1 computer, lifetime</div><ul>
+      <li>Everything in Free</li><li><b>Unlimited data recovery</b></li><li>Secure erase + certificates</li><li>GPU stress test</li><li>No watermark, unlimited history</li></ul>
       <a class="btn" data-buy="personal" href="#">Buy Personal</a></div>
     <div class="plan best"><span class="tag">BEST FOR SHOPS</span><h3>Pro</h3><div class="price">$49 <small>/ year</small></div><div class="who">3 computers - repair shops, refurbishers, resellers</div><ul>
-      <li>Everything in Personal</li><li><b>Your shop name on every report</b></li><li><b>QR code + report code</b></li><li>Excel export of all checkups</li><li>All updates while subscribed</li><li>Priority email support</li></ul>
+      <li>Everything in Personal</li><li><b>Your shop name on every report & certificate</b></li><li><b>QR code + report code</b></li><li>Excel export of all checkups</li><li>All updates while subscribed</li></ul>
       <a class="btn primary" data-buy="pro" href="#">Buy Pro</a></div>
     <div class="plan"><h3>Technician</h3><div class="price">$99 <small>/ year</small></div><div class="who">10 computers - teams, IT services, MSPs</div><ul>
-      <li>Everything in Pro</li><li><b>Use on 10 computers</b></li><li>One report history per technician</li><li>Early access to new features</li><li>Priority support</li></ul>
+      <li>Everything in Pro</li><li><b>Use on 10 computers</b></li><li>Early access to new features</li><li>Priority support</li></ul>
       <a class="btn" data-buy="technician" href="#">Buy Technician</a></div>
   </div>
   <p class="note" data-buynote>30-day money-back guarantee. Your license key arrives by email right after checkout.</p>
 </div></section>
 
 <section id="download" class="alt"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">Download</span><h2>Free download - version <span data-ver>3.0</span></h2>
-    <p>Windows may show "Windows protected your PC" the first time - click <b>More info → Run anyway</b>. <a href="install.html">Step-by-step install guide</a>.</p></div>
-  <div class="dl">
+  <div class="sec-head rv"><span class="eyebrow">Download</span><h2>Free download - version <span data-ver>3.3</span></h2>
+    <p>Windows may show "Windows protected your PC" the first time - click <b>More info → Run anyway</b>. <a href="install.html">Install guide</a>.</p></div>
+  <div class="dl" data-stagger>
     <div class="card" data-os="windows"><div class="os">Windows <span class="badge">Recommended</span></div><div class="meta">Installer for Windows 10 and 11 (64-bit). Adds a Start-menu shortcut.</div><a class="btn primary" data-dl="windowsSetup">Download installer (.exe)</a>
       <a class="small" data-dl="windowsPortable" style="text-align:center">or the portable .exe (no install)</a></div>
-    <div class="card" data-os="mac"><div class="os">macOS <span class="badge">Beta</span></div><div class="meta">Apple Silicon (M1 - M4). First open: System Settings → Privacy &amp; Security → Open Anyway.</div><a class="btn primary" data-dl="mac">Download .dmg</a></div>
+    <div class="card" data-os="mac"><div class="os">macOS</div><div class="meta">Apple Silicon (M1 - M4). First open: System Settings → Privacy &amp; Security → Open Anyway.</div><a class="btn primary" data-dl="mac">Download .dmg</a></div>
   </div>
 </div></section>
 
 <section id="faq"><div class="wrap" style="max-width:820px">
-  <div class="sec-head"><span class="eyebrow">FAQ</span><h2>Questions</h2></div>
-  <details><summary>Does RigCheck send my data anywhere?</summary><p>No. Every test runs on the computer itself and nothing is uploaded. The app only goes online for the internet speed test, IP / domain lookups you start, and a small daily check for new versions.</p></details>
-  <details><summary>Why does Windows say "Windows protected your PC"?</summary><p>SmartScreen shows this for apps from smaller developers until they build download reputation. Click <b>More info → Run anyway</b>. You can check the file yourself on VirusTotal, and the app never changes your system without asking.</p></details>
-  <details><summary>Can it recover files from my laptop's internal SSD?</summary><p>Usually not. SSDs erase deleted data in the background (TRIM), so nothing is left to recover. Recovery works best on USB sticks, SD cards and hard disks (HDD). Try the free scan first - you see every file before you pay.</p></details>
-  <details><summary>Do I need an internet connection to activate Pro?</summary><p>Once, to activate the key. After that RigCheck works fully offline.</p></details>
-  <details><summary>Can I move my license to a new computer?</summary><p>Yes - remove the license on the old computer in <i>RigCheck Pro → Remove license</i>, then enter the key on the new one.</p></details>
-  <details><summary>What if it doesn't work for me?</summary><p>Email us within 30 days for a full refund - no questions asked. Support: <a data-email data-fallback="the email in your receipt"></a>.</p></details>
+  <div class="sec-head rv"><span class="eyebrow">FAQ</span><h2>Questions</h2></div>
+  <div data-stagger>
+  <details><summary>Does RigCheck send my data anywhere?</summary><p>No. Every test runs on the computer itself and nothing is uploaded. The app only goes online for the speed test, lookups you start, and a small check for new versions.</p></details>
+  <details><summary>Why does Windows say "Windows protected your PC"?</summary><p>SmartScreen shows this for apps from smaller developers until they build download reputation. Click <b>More info → Run anyway</b>.</p></details>
+  <details><summary>Is secure erase really permanent?</summary><p>Yes. Every sector is overwritten and read back to verify. Erased data can't be recovered by RigCheck or any other recovery tool. The system drive is always protected.</p></details>
+  <details><summary>Can it recover files from a laptop's internal SSD?</summary><p>Usually not - SSDs erase deleted data in the background (TRIM). Recovery works best on USB sticks, SD cards and hard disks. The free scan shows every file before you pay.</p></details>
+  <details><summary>What if it doesn't work for me?</summary><p>Ask within 30 days for a full refund - no questions asked.</p></details>
+  </div>
+</div></section>
+
+<section class="final alt"><div class="orb a" style="left:30%;top:-200px;opacity:.35"></div><div class="wrap rv" style="position:relative">
+  <h2>Check your next computer<br><span class="gold">before you pay for it.</span></h2>
+  <p class="muted" style="font-size:18px;margin:18px 0 28px">Free forever for personal use. Pro free for 14 days.</p>
+  <a class="btn primary big" data-main-dl href="#download">Download free</a>
 </div></section>
 </main>
 
