@@ -29,15 +29,21 @@
   </ol>
   <p class="muted small">Want to double-check the file? Upload it to <a href="https://www.virustotal.com" rel="noopener">VirusTotal</a> - it scans with 70+ antivirus engines.</p>
 
-  <h2>macOS (beta, Apple Silicon)</h2>
+  <h2 id="mac">macOS (beta, Apple Silicon)</h2>
+  <div class="callout">
+    <b>Seeing "Apple could not verify RigCheck is free of malware"?</b> That's expected. It means RigCheck isn't registered with Apple's paid developer program yet - not that anything was found in it. macOS shows this for every app from outside the App Store that isn't notarized. Click <b>Done</b> (not Move to Trash) and follow the steps below. You only do this once - later updates install from inside the app.
+  </div>
   <ol class="steps">
     <li>Open <code>RigCheck-mac.dmg</code> and drag <b>RigCheck</b> into <b>Applications</b>.</li>
-    <li>Open RigCheck once. macOS will say it can't verify the developer - click <b>Done</b>.</li>
-    <li>Open <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>:
+    <li>Open RigCheck from Applications. macOS shows this message - click <b>Done</b>:
+      <div class="mock mac dlg"><div class="ico">!</div><b>"RigCheck" Not Opened</b><p>Apple could not verify "RigCheck" is free of malware that may harm your Mac or compromise your privacy.</p><span class="b">Move to Trash</span><span class="b hl">Done</span></div></li>
+    <li>Open <b>System Settings → Privacy &amp; Security</b>, scroll to the bottom and click <b>Open Anyway</b>:
       <div class="mock mac"><div class="row"><b>"RigCheck" was blocked to protect your Mac.</b><span>Open Anyway</span></div></div></li>
-    <li>Confirm with your password or Touch ID. From now on RigCheck opens normally.</li>
-    <li>For Wi-Fi names, click <b>Allow Location</b> on the Wi-Fi page. Data recovery asks for your password to read the drive.</li>
+    <li>Enter your password or use Touch ID, then click <b>Open</b>. From now on RigCheck opens normally.</li>
+    <li>For Wi-Fi names, click <b>Allow Location</b> on the Wi-Fi page. Data recovery and secure erase ask for your password to access the drive.</li>
   </ol>
+  <p class="muted small">Comfortable with Terminal? This does the same thing in one step:</p>
+  <pre>xattr -dr com.apple.quarantine /Applications/RigCheck.app</pre>
 
   <h2>Activating Pro</h2>
   <ol class="steps">
