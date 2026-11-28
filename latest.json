@@ -1,18 +1,18 @@
 {
-  "version": "3.4",
-  "notes": "Driver updates - newer drivers for this PC from Windows Update, installed in one click",
+  "version": "3.4.1",
+  "notes": "New Mono Chrome look, plus Driver updates",
   "downloads": {
     "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
     "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg"
   },
   "files": {
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.0/RigCheck-mac.dmg",
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.0/RigCheck-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.0/RigCheck-windows.exe"
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.1/RigCheck-mac.dmg",
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.1/RigCheck-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.4.1/RigCheck-windows.exe"
   },
   "sha256": {
-    "mac": "e98d5258a31950908c27e4fe6928bb3c83de2c5ed610858d795ab11171b3d35b",
-    "windows_setup": "977a1275686d104fcf1603cd7e5b9b6f66f0ec37ee04d21ff0d9955b7fb17aab",
-    "windows_portable": "fe257bc01d5d84b851054c6c8b304f403db16e666c031ad0871c7c1642e1465e"
+    "mac": "3723f9a85abb069c0cda687bca27b16bce574d82a5a02e6465767049ac80f755",
+    "windows_setup": "4f22d0ea391247f531da006175957b093605e52cd318f6b021ba007355674b9f",
+    "windows_portable": "c821681657b118c982dac273bcb32c5fc1bd55161ad47246fc5638f45244b190"
   }
 }
