@@ -1,5 +1,5 @@
 {
-  "version": "3.2.0",
+  "version": "3.2",
   "notes": "Data recovery fix for Mac, Polar-ready licensing",
   "downloads": {
     "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
