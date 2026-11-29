@@ -13,7 +13,7 @@ window.RC = {
   // Myanmar customers (mm/ page) - pay with KPay, key arrives by email after you approve
   mm: {
     orderApi: "",            // Google Apps Script web app URL (ends with /exec) - see shop-mm/README.md
-    kpayName: "",            // KPay account name, e.g. "Zwe Htet Aung"
+    kpayName: "",            // KPay account name, e.g. "Your Name"
     kpayPhone: "",           // KPay phone number, e.g. "09 xxx xxx xxx"
     prices: { personal: 35000, pro: 90000, technician: 180000 },
   },
