@@ -161,3 +161,31 @@ pre{background:#050507;border:1px solid var(--line)}
 .plan .tag{background:var(--card);color:var(--gold2);border:1px solid rgba(227,176,75,.45)}
 .price{font-family:var(--sans);letter-spacing:-.04em}
 footer{border-top-color:var(--line);color:var(--faint)}
+
+/* ================= 2026-11-29 (2): Linear-style tokens, same as home.css ================= */
+:root,:root:not([data-theme="light"]){
+  --bg:#010102; --bg2:#0f1011; --card:#0f1011; --line:#23252a; --line2:#34343a;
+  --text:#f7f8f8; --muted:#8a8f98; --faint:#62666d; --ink:#f7f8f8;
+  --gold:#e3b04b; --gold2:#e3b04b; --on:#161004;
+  --sans:Inter,"SF Pro Display",-apple-system,system-ui,"Segoe UI",Roboto,sans-serif; --serif:var(--sans);
+  --shadow:none;
+}
+body{background:#010102;font-family:var(--sans);letter-spacing:-.05px;font-feature-settings:"cv01","cv09","ss03"}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em}
+a{color:var(--text);text-decoration-color:#3e3e44;text-underline-offset:3px}
+.btn{border-radius:8px;padding:8px 14px;font-size:14px;font-weight:500;background:#0f1011;border:1px solid #23252a;box-shadow:none}
+.btn:hover{transform:none;background:#141516;border-color:#34343a}
+.btn.primary{background:#e3b04b;color:#161004;border-color:#e3b04b;box-shadow:none}
+.btn.primary:hover{background:#f0c46a}
+.nav{background:rgba(1,1,2,.82);border-bottom:1px solid #23252a}
+.nav .wrap{height:56px}
+.brand{font-size:16px;font-weight:600}.brand img{width:24px;height:24px;border-radius:6px}
+.card,.callout,details,.plan,.mm-step{background:#0f1011;border:1px solid #23252a;border-radius:12px}
+.callout{border-left:2px solid #e3b04b}
+.steps>li::before,.list li::before,.mm-step b{background:#e3b04b;color:#161004}
+.plan.best,.plan.pick.sel{background:#141516;border-color:#3e3e44;box-shadow:none}
+.plan .tag{background:#18191a;color:#e3b04b;border:1px solid rgba(227,176,75,.4)}
+input[type=text],input[type=email],input[type=tel],.drop{background:#0f1011;border-color:#34343a;border-radius:8px}
+.kpay{border-radius:12px}
+code,kbd{background:#141516;border-color:#34343a}
+footer{border-top-color:#23252a}
