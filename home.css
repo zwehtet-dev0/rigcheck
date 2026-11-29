@@ -302,3 +302,5 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--text
 .region-opt b{display:block;font-size:17px}
 .region-opt small{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
 .region-opt i{margin-left:auto;font-style:normal;color:var(--gold);font-size:20px}
+
+.region[hidden]{display:none}
