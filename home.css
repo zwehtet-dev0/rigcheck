@@ -204,6 +204,27 @@ section{padding:104px 0;position:relative}
 .hs-dots i.on{width:22px;background:var(--gold);box-shadow:0 0 10px rgba(var(--warm),.7)}
 @media (max-width:860px){.hs-card{width:82vw;transform:translateX(calc(var(--d) * 22%)) scale(var(--s))}.hs-card p{display:none}}
 
+/* videos: one big screen, keycap-style tabs under it; each tab fills while its clip plays */
+.vw-stage{max-width:960px;margin:0 auto;position:relative}
+.vw-stage::before{content:"";position:absolute;left:8%;right:8%;top:5%;height:70%;background:radial-gradient(closest-side,rgba(var(--warm),.22),transparent);filter:blur(40px);pointer-events:none}
+.vw-screen{position:relative;display:grid;padding:10px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.015)),#0c0d0f;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.09),inset 0 1px 0 rgba(255,255,255,.16),0 40px 100px -30px rgba(0,0,0,.9)}
+.vw-screen video{grid-area:1/1;display:block;width:100%;height:auto;aspect-ratio:1600/1004;border-radius:13px;background:#0b0d12;box-shadow:0 0 0 1px rgba(0,0,0,.6);
+  opacity:0;transform:scale(.985);transition:opacity .5s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.vw-screen video.on{opacity:1;transform:none}
+.vw-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;position:relative}
+.vw-tabs button{all:unset;cursor:pointer;position:relative;overflow:hidden;padding:16px 18px 20px;border-radius:14px;text-align:left;
+  background:rgba(255,255,255,.025);box-shadow:inset 0 0 0 1px var(--line);transition:background .25s,box-shadow .25s}
+.vw-tabs button:hover{background:rgba(255,255,255,.045)}
+.vw-tabs button:focus-visible{outline:2px solid rgba(242,184,75,.55);outline-offset:2px}
+.vw-tabs button.on{background:var(--card);box-shadow:var(--lift)}
+.vw-tabs b{display:block;font-size:15px;font-weight:600;color:var(--ink3);transition:color .25s}
+.vw-tabs button.on b{color:var(--ink)}
+.vw-tabs span{display:block;margin-top:2px;font-size:13px;color:var(--ink4)}
+.vw-tabs i{position:absolute;left:18px;right:18px;bottom:10px;height:2px;border-radius:1px;background:rgba(255,255,255,.06);overflow:hidden}
+.vw-tabs s{display:block;height:100%;width:100%;background:linear-gradient(90deg,rgb(var(--coral)),var(--gold));transform-origin:0 50%;transform:scaleX(var(--p,0));text-decoration:none}
+@media (max-width:700px){.vw-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.vw-tabs button{padding:12px 10px 16px}.vw-tabs b{font-size:13px}.vw-tabs span{display:none}.vw-tabs i{left:10px;right:10px;bottom:8px}}
+
 /* comparison */
 .cmp{border-radius:20px;overflow:hidden;background:var(--card);box-shadow:var(--lift)}
 .cmp table{width:100%;border-collapse:collapse}

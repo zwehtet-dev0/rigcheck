@@ -77,6 +77,26 @@
       if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1)); }, {passive: true});
     draw(); restart();
   });
+  // video tabs: play the chosen clip while on screen, fill its tab bar, move to the next clip when it ends
+  $$(".vw-stage").forEach(st => {
+    const vids = [...st.querySelectorAll("video")], tabs = [...st.querySelectorAll(".vw-tabs button")];
+    let cur = 0, seen = false;
+    const play = () => { const v = vids[cur]; if (v.preload !== "auto") v.preload = "auto"; const p = v.play(); if (p) p.catch(() => {}); };
+    const show = i => {
+      vids[cur].pause(); tabs[cur].style.setProperty("--p", 0);
+      cur = i; vids.forEach((v, k) => v.classList.toggle("on", k === i));
+      tabs.forEach((t, k) => { t.classList.toggle("on", k === i); t.setAttribute("aria-selected", k === i ? "true" : "false"); });
+      vids[i].currentTime = 0; if (seen) play();
+    };
+    tabs.forEach((t, i) => t.addEventListener("click", () => show(i)));
+    vids.forEach((v, i) => {
+      v.addEventListener("timeupdate", () => { if (i === cur && v.duration) tabs[i].style.setProperty("--p", (v.currentTime / v.duration).toFixed(3)); });
+      v.addEventListener("ended", () => show((i + 1) % vids.length));
+    });
+    if (reduce) { vids.forEach(v => v.controls = true); return; }
+    new IntersectionObserver(es => es.forEach(e => { seen = e.isIntersecting; seen ? play() : vids[cur].pause(); }), { threshold: 0.35 }).observe(st);
+  });
+
   // checklist ticks one by one
   const ticks = $$("[data-ticks]").map(ul => [ul, [...ul.children]]);
   // before & after numbers move with the scroll

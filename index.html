@@ -12,17 +12,17 @@
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="home.css?v=44">
+<link rel="stylesheet" href="home.css?v=45">
 <script>document.documentElement.classList.add("js")</script>
 <script src="config.js"></script>
-<script src="motion.js?v=41" defer></script>
+<script src="motion.js?v=42" defer></script>
 </head>
 <body>
 <div class="progress"></div>
 
 <header class="nav"><div class="bar">
   <a class="brand" href="#"><img src="img/icon.png" alt=""><span>Rig<em>Check</em></span></a>
-  <nav class="links"><a href="#features">Features</a><a href="#compare">Compare</a><a href="#tour">Tour</a><a href="#shops">For shops</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+  <nav class="links"><a href="#features">Features</a><a href="#watch">Watch</a><a href="#compare">Compare</a><a href="#tour">Tour</a><a href="#shops">For shops</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
   <button class="btn buy-btn" type="button" data-region-open>Purchase</button>
   <a class="btn primary" href="#download"><span class="long">Download free</span><span class="short">Download</span></a>
 </div></header>
@@ -81,6 +81,23 @@
     <div class="tile t-third"><span class="tag">Erase</span><h3>Wipe with a certificate.</h3><p>NIST 800-88 overwrite, read-back verified, signed certificate with your name.</p></div>
     <div class="tile t-third"><span class="tag">Recover</span><h3>Get deleted files back.</h3><p>Photos, videos and documents from USB sticks, SD cards and hard disks.</p></div>
     <div class="tile t-third"><span class="tag">Set up</span><h3>New PC in minutes.</h3><p>Windows 11 check, original BIOS key and 20 popular apps installed in one go.</p></div>
+  </div>
+</div></section>
+
+<!-- VIDEOS -->
+<section id="watch" class="vw"><div class="wrap">
+  <div class="sec-head center"><span class="eyebrow rv">See it work</span><h2 class="rv">The real app, at real speed.<br><span class="muted">No mock-ups.</span></h2></div>
+  <div class="vw-stage rv z">
+    <div class="vw-screen">
+      <video class="on" src="img/v-hardware.mp4" poster="img/v-hardware.webp" muted playsinline preload="none" width="1600" height="1004" aria-label="Hardware check"></video>
+      <video src="img/v-cleanup.mp4" poster="img/v-cleanup.webp" muted playsinline preload="none" width="1600" height="1004" aria-label="Duplicate finder"></video>
+      <video src="img/v-uninstall.mp4" poster="img/v-uninstall.webp" muted playsinline preload="none" width="1600" height="1004" aria-label="Uninstaller"></video>
+    </div>
+    <div class="vw-tabs" role="tablist">
+      <button type="button" role="tab" class="on" aria-selected="true"><b>Hardware check</b><span>CPU, memory and SSD health in seconds</span><i><s></s></i></button>
+      <button type="button" role="tab" aria-selected="false"><b>Duplicate finder</b><span>84,613 files looked at, 183 MB found</span><i><s></s></i></button>
+      <button type="button" role="tab" aria-selected="false"><b>Uninstaller</b><span>Every app with its real size</span><i><s></s></i></button>
+    </div>
   </div>
 </div></section>
 
