@@ -10,7 +10,7 @@
 <meta property="og:description" content="Drive health, stress tests, problem solver, cleaner, recovery, secure erase and branded reports in one offline app.">
 <meta property="og:image" content="img/v36-home.webp">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="home.css?v=36">
+<link rel="stylesheet" href="home.css?v=37">
 <script>document.documentElement.classList.add("js")</script>
 <script src="config.js"></script>
 <script src="motion.js" defer></script>
@@ -20,8 +20,9 @@
 
 <header class="nav"><div class="bar">
   <a class="brand" href="#"><img src="img/icon.png" alt=""><span>Rig<em>Check</em></span></a>
-  <nav class="links"><a href="#features">Features</a><a href="#compare">Compare</a><a href="#tour">Tour</a><a href="#shops">For shops</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="mm/" lang="my">မြန်မာ</a></nav>
-  <a class="btn primary" href="#download">Download free</a>
+  <nav class="links"><a href="#features">Features</a><a href="#compare">Compare</a><a href="#tour">Tour</a><a href="#shops">For shops</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+  <button class="btn buy-btn" type="button" data-region-open>Purchase</button>
+  <a class="btn primary" href="#download"><span class="long">Download free</span><span class="short">Download</span></a>
 </div></header>
 
 <main>
@@ -252,6 +253,24 @@
 </div></section>
 </main>
 
+<!-- Purchase: choose a region -->
+<div class="region" id="region" hidden>
+  <div class="region-box" role="dialog" aria-modal="true" aria-labelledby="regionTitle">
+    <button class="region-x" type="button" data-region-close aria-label="Close">×</button>
+    <span class="eyebrow">Purchase</span>
+    <h3 id="regionTitle">Where are you buying from?</h3>
+    <p class="muted">Prices and payment methods depend on your region.</p>
+    <div class="region-opts">
+      <a class="region-opt" href="mm/" lang="my">
+        <span class="flag">🇲🇲</span>
+        <span><b>Myanmar</b><small>မြန်မာ · KPay နဲ့ ကျပ်ငွေဖြင့် ဝယ်ယူရန်</small></span><i>→</i></a>
+      <a class="region-opt" href="#pricing" data-region-close>
+        <span class="flag">🌍</span>
+        <span><b>Other regions</b><small>Card checkout in USD - coming soon</small></span><i>→</i></a>
+    </div>
+  </div>
+</div>
+
 <footer><div class="wrap">
   <a class="brand" href="#" style="font-size:16px"><img src="img/icon.png" alt="" style="width:24px;height:24px"><span>Rig<em>Check</em></span></a>
   <span>© <span data-year>2026</span> ZHA</span>
@@ -259,6 +278,15 @@
 </div></footer>
 <script>
 document.querySelectorAll(".cmp tbody tr").forEach((r, k) => r.style.setProperty("--k", k));
+// Purchase -> region chooser
+const RG = document.getElementById("region");
+const rgOpen = () => { RG.hidden = false; requestAnimationFrame(() => RG.classList.add("on")); document.body.style.overflow = "hidden"; };
+const rgClose = () => { RG.classList.remove("on"); document.body.style.overflow = ""; setTimeout(() => RG.hidden = true, 250); };
+document.querySelectorAll("[data-region-open]").forEach(b => b.addEventListener("click", rgOpen));
+document.querySelectorAll("[data-region-close]").forEach(b => b.addEventListener("click", rgClose));
+RG.addEventListener("click", e => { if (e.target === RG) rgClose(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && !RG.hidden) rgClose(); });
+if (location.hash === "#purchase") rgOpen();
 // bento tiles: soft gold light follows the mouse
 document.querySelectorAll(".tile").forEach(t => t.addEventListener("pointermove", e => {
   const r = t.getBoundingClientRect(); t.style.setProperty("--mx", (e.clientX - r.left) + "px"); t.style.setProperty("--my", (e.clientY - r.top) + "px");

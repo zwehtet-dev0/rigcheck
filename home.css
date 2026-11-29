@@ -282,3 +282,23 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--text
 .js .cmp .yes{transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--k,0) * 60ms + .35s)}
 .js .cmp.in tbody tr{opacity:1;transform:none}.js .cmp.in .yes{transform:none}
 @media (prefers-reduced-motion:reduce){.js .cmp tbody tr,.js .cmp .yes{opacity:1;transform:none}}
+
+/* Purchase button + region chooser */
+.nav .buy-btn{padding:10px 16px;font-size:14px;margin-left:4px}
+.nav .short{display:none}
+@media (max-width:900px){.nav .buy-btn{margin-left:auto}.nav .btn.primary{margin-left:0}}
+@media (max-width:520px){.nav .long{display:none}.nav .short{display:inline}.nav .bar{gap:8px;padding-left:12px}.nav .btn{padding:9px 13px;font-size:13px}.brand span{font-size:16px}}
+.region{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .25s}
+.region.on{opacity:1}
+.region-box{position:relative;width:min(520px,100%);background:var(--card);border:1px solid var(--line2);border-radius:24px;padding:30px;box-shadow:var(--shadow);transform:translateY(14px) scale(.98);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.region.on .region-box{transform:none}
+.region-box h3{font-size:26px;margin-bottom:6px}
+.region-x{all:unset;cursor:pointer;position:absolute;top:14px;right:18px;font-size:26px;color:var(--muted);line-height:1}
+.region-x:hover{color:var(--text)}
+.region-opts{display:grid;gap:12px;margin-top:22px}
+.region-opt{display:flex;align-items:center;gap:16px;padding:18px;border-radius:18px;border:1px solid var(--line2);background:var(--card2);color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
+.region-opt:hover{border-color:rgba(227,176,75,.6);transform:translateY(-2px)}
+.region-opt .flag{font-size:30px;line-height:1}
+.region-opt b{display:block;font-size:17px}
+.region-opt small{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.region-opt i{margin-left:auto;font-style:normal;color:var(--gold);font-size:20px}
