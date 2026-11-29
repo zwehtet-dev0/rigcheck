@@ -1,18 +1,18 @@
 {
-  "version": "3.6.1",
-  "notes": "Cleaner sidebar header",
+  "version": "3.6.2",
+  "notes": "Check for updates button and more reliable update checks",
   "downloads": {
     "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
     "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg"
   },
   "files": {
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.1/RigCheck-mac.dmg",
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.1/RigCheck-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.1/RigCheck-windows.exe"
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.2/RigCheck-mac.dmg",
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.2/RigCheck-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.2/RigCheck-windows.exe"
   },
   "sha256": {
-    "mac": "aadb050f9a1830f5db9e7f87cee56c6714a7b0eec66dc49d48dc0bd6835946aa",
-    "windows_setup": "5d2187940105af76e89e6b5f0f8b8d0a6b94f859973290fdf0ce8bcbc4944c2e",
-    "windows_portable": "64531276638b34a21422cf32026c97a5c2c34e0b7deb89d561a03c8b43b558d2"
+    "mac": "5dd2ed32f76091ca622ccc5462cefce34489a48ceb53d7ed13658dac3d220a86",
+    "windows_setup": "04497f10de4ce0fd637af8af61b2d90f0d40074adf886eccdda8b6277aca8a79",
+    "windows_portable": "608d814613063d15afc17ed8020c53547b651221352d6dd5d625184400a18e77"
   }
 }
