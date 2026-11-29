@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RigCheck - check, fix and prove any PC</title>
-<meta name="description" content="Check any Windows PC or Mac in 2 minutes, find why it is slow or crashing, fix it, and hand over a branded health report. Used laptop check, secure erase, data recovery and shop tools. Works offline.">
-<meta property="og:title" content="RigCheck - check it, fix it, prove it">
-<meta property="og:description" content="PC inspection, problem solver, repair tools, branded reports, secure erase and data recovery in one offline app.">
+<meta name="theme-color" content="#09090b">
+<title>RigCheck - one app to check, fix and prove any PC</title>
+<meta name="description" content="RigCheck replaces a drawer full of PC utilities: drive health, stress tests, problem solver, cleaner, data recovery, secure erase and branded health reports. Windows and Mac. Works offline.">
+<meta property="og:title" content="RigCheck - one app to check, fix and prove any PC">
+<meta property="og:description" content="Drive health, stress tests, problem solver, cleaner, recovery, secure erase and branded reports in one offline app.">
 <meta property="og:image" content="img/v36-home.webp">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="home.css">
 <script>document.documentElement.classList.add("js")</script>
 <script src="config.js"></script>
 <script src="motion.js" defer></script>
@@ -18,46 +18,101 @@
 <body>
 <div class="progress"></div>
 
-<header class="nav"><div class="wrap">
+<header class="nav"><div class="bar">
   <a class="brand" href="#"><img src="img/icon.png" alt=""><span>Rig<em>Check</em></span></a>
-  <nav class="links"><a href="#tour">Tour</a><a href="#fix">Fix</a><a href="#buyers">Buying used</a><a href="#shops">For shops</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="mm/" lang="my" title="Myanmar page">🇲🇲 မြန်မာ</a></nav>
+  <nav class="links"><a href="#features">Features</a><a href="#compare">Compare</a><a href="#tour">Tour</a><a href="#shops">For shops</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="mm/" lang="my">မြန်မာ</a></nav>
   <a class="btn primary" href="#download">Download free</a>
 </div></header>
 
 <main>
 <!-- HERO -->
 <section class="hero2">
-  <div class="orb a"></div><div class="orb b"></div>
   <div class="wrap" style="position:relative">
-    <div class="pill" style="opacity:0;animation:fadeUp .8s .05s forwards"><b>New in 3.6</b> · Problem solver, repair tools &amp; shop tools</div>
-    <h1><span data-split>Check it. Fix it.</span><br><span class="gold" data-split data-start="4">Prove it.</span></h1>
-    <p class="lead">RigCheck inspects any PC or Mac in about two minutes, tells you in plain words why it is slow or crashing, fixes what it can - and turns it all into a report your customers trust.</p>
-    <div class="cta"><a class="btn primary big" data-main-dl href="#download">Download free</a><a class="btn big" href="#tour">See how it works ↓</a></div>
-    <div class="osline">Windows 10 / 11 · macOS · Works offline · No account needed</div>
-    <div class="stage"><div class="tilt glint"><img src="img/v36-home.webp" alt="RigCheck home dashboard" width="1600" height="1012"></div></div>
+    <div class="pill"><b>3.6</b> Problem solver, repair tools &amp; shop tools are here</div>
+    <h1><span data-split>One app to check,</span><br><span class="grad" data-split data-start="4">fix and prove any PC.</span></h1>
+    <p class="lede">Drive health, stress tests, a plain-English problem solver, cleanup, data recovery, secure erase and branded health reports - everything a PC shop reaches for, in one offline app.</p>
+    <div class="cta"><a class="btn primary big" data-main-dl href="#download">Download free</a><a class="btn big" href="#compare">Compare with other tools</a></div>
+    <div class="osline">Windows 10 / 11 &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; No account</div>
+    <div class="stage">
+      <div class="chip c1 parallax" data-parallax="-60"><i>💽</i><div>Drive health<b>96%</b></div></div>
+      <div class="chip c2 parallax" data-parallax="-110"><i>🏅</i><div>Inspection grade<b>A</b></div></div>
+      <div class="chip c3 parallax" data-parallax="-30"><i>🔋</i><div>Battery<b>83% · 312 cycles</b></div></div>
+      <div class="tilt"><img src="img/v36-home.webp" alt="RigCheck dashboard" width="1600" height="1012"></div>
+    </div>
   </div>
   <div class="marquee"><div class="track">
-    <span>Problem solver</span><span>S.M.A.R.T. drive health</span><span>Battery wear</span><span>Blue screen analyzer</span><span>Used laptop check</span><span>System file repair</span><span>Duplicate finder</span><span>Before &amp; after reports</span><span>Secure erase</span><span>Data recovery</span><span>Driver updates</span><span>Branded PDF reports</span>
-    <span>Problem solver</span><span>S.M.A.R.T. drive health</span><span>Battery wear</span><span>Blue screen analyzer</span><span>Used laptop check</span><span>System file repair</span><span>Duplicate finder</span><span>Before &amp; after reports</span><span>Secure erase</span><span>Data recovery</span><span>Driver updates</span><span>Branded PDF reports</span>
+    <span>Drive health</span><span>Battery wear</span><span>CPU &amp; GPU stress test</span><span>Problem solver</span><span>Blue screen analyzer</span><span>Used laptop check</span><span>System file repair</span><span>Duplicate finder</span><span>Data recovery</span><span>Secure erase</span><span>Branded reports</span><span>Before &amp; after</span>
+    <span>Drive health</span><span>Battery wear</span><span>CPU &amp; GPU stress test</span><span>Problem solver</span><span>Blue screen analyzer</span><span>Used laptop check</span><span>System file repair</span><span>Duplicate finder</span><span>Data recovery</span><span>Secure erase</span><span>Branded reports</span><span>Before &amp; after</span>
   </div></div>
 </section>
 
 <!-- STATS -->
-<section><div class="wrap stats" data-stagger>
+<section style="padding-top:90px;padding-bottom:40px"><div class="wrap"><div class="stats" data-stagger>
   <div class="stat"><b data-count="50" data-suffix="+">0</b><span>tools in one app</span></div>
+  <div class="stat"><b data-count="9" data-suffix=" → 1">0</b><span>apps it replaces</span></div>
   <div class="stat"><b data-count="2" data-suffix=" min">0</b><span>for a full checkup</span></div>
   <div class="stat"><b data-count="100" data-suffix="%">0</b><span>offline - nothing uploaded</span></div>
-  <div class="stat"><b data-count="14" data-suffix=" days">0</b><span>free Pro trial - no card</span></div>
+</div></div></section>
+
+<!-- STATEMENT -->
+<section class="statement"><div class="wrap">
+  <p data-scrub-words>Most PC tools give you a number. RigCheck tells you what is wrong, why it matters and exactly what to do next.</p>
 </div></section>
 
-<!-- STATEMENT (words light up as you scroll) -->
-<section class="statement"><div class="wrap">
-  <p data-scrub-words>Most PC tools tell you a number. RigCheck tells you what is wrong, why it matters, and exactly what to do next - in words anyone can understand.</p>
+<!-- BENTO FEATURES -->
+<section id="features" style="padding-top:40px"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow rv">Features</span><h2 class="rv">Everything on the bench.<br><span class="muted">Nothing you don't need.</span></h2></div>
+  <div class="bento" data-stagger>
+    <div class="tile t-wide"><span class="tag">New · Problem solver</span><h3>Pick the problem. Get the cause.</h3><p>Slow, crashing, freezing, hot, draining battery? RigCheck runs the right checks and lists the likely causes - most likely first, with what to do.</p>
+      <div class="shot"><img src="img/v36-solver.webp" alt="Problem solver" loading="lazy"></div></div>
+    <div class="tile t-third"><span class="tag">Health</span><h3>Drive, battery, CPU, GPU, RAM.</h3><p>S.M.A.R.T. life left, real battery capacity and full-load stress tests that catch overheating.</p>
+      <div class="big-num" data-count="30" data-suffix="+">0</div><p style="margin-top:6px">hardware checks</p></div>
+    <div class="tile t-third"><span class="tag">Grade</span><h3>A, B or C - at a glance.</h3><p>Every checkup ends in one grade buyers understand.</p>
+      <div class="grade"><span class="on">A</span><span>B</span><span>C</span></div></div>
+    <div class="tile t-wide"><span class="tag">Used laptop check</span><h3>Catch the tricks before you pay.</h3><p>Accounts still signed in, company control, renamed graphics cards, faked processor names, worn batteries.</p>
+      <div class="shot"><img src="img/v36-buyer.webp" alt="Used laptop check" loading="lazy"></div></div>
+    <div class="tile t-half"><span class="tag">Repair</span><h3>Fix it, not just find it.</h3>
+      <ul class="mini-list"><li>System file repair (SFC + DISM)</li><li>Restore points &amp; services</li><li>Driver updates &amp; backup</li><li>Startup apps &amp; boot time</li></ul></div>
+    <div class="tile t-half"><span class="tag">Clean up</span><h3>Free space safely.</h3>
+      <ul class="mini-list"><li>Junk, caches &amp; Recycle Bin</li><li>Exact duplicate files</li><li>Empty folders &amp; old downloads</li><li>Uninstaller with leftovers</li></ul></div>
+    <div class="tile t-third"><span class="tag">Erase</span><h3>Wipe with a certificate.</h3><p>NIST 800-88 overwrite, read-back verified, signed certificate with your name.</p></div>
+    <div class="tile t-third"><span class="tag">Recover</span><h3>Get deleted files back.</h3><p>Photos, videos and documents from USB sticks, SD cards and hard disks.</p></div>
+    <div class="tile t-third"><span class="tag">Set up</span><h3>New PC in minutes.</h3><p>Windows 11 check, original BIOS key and 20 popular apps installed in one go.</p></div>
+  </div>
+</div></section>
+
+<!-- COMPARISON -->
+<section id="compare" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="sec-head center"><span class="eyebrow rv">Compare</span><h2 class="rv">Nine downloads. Or one.</h2>
+    <p class="lede rv">Technicians usually juggle a different utility for every job. RigCheck does them all in one window - and adds the parts no single tool covers.</p></div>
+  <div class="cmp rv"><table>
+    <thead><tr><th>Job</th><th>Usually done with</th><th class="rc">RigCheck</th></tr></thead>
+    <tbody>
+      <tr><td>Drive health (S.M.A.R.T.)</td><td class="usual">CrystalDiskInfo</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr><td>Hardware details &amp; sensors</td><td class="usual">HWiNFO, CPU-Z</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr><td>CPU &amp; GPU stress test</td><td class="usual">Prime95, FurMark</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr><td>Battery wear report</td><td class="usual">BatteryInfoView, coconutBattery</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr><td>Junk cleaner &amp; uninstaller</td><td class="usual">CCleaner, Revo Uninstaller</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr><td>Driver updates</td><td class="usual">Driver Booster</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr><td>Duplicate files</td><td class="usual">dupeGuru</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr><td>Data recovery</td><td class="usual">Recuva, PhotoRec</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr><td>Secure erase</td><td class="usual">DBAN, Eraser</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr class="only"><td>Plain-English problem solver</td><td class="usual">No common tool</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr class="only"><td>Used laptop check (locks, fake parts)</td><td class="usual">No common tool</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr class="only"><td>Branded PDF report with A/B/C grade &amp; QR</td><td class="usual">No common tool</td><td class="rc"><span class="yes">✓</span></td></tr>
+      <tr class="only"><td>Before &amp; after service report</td><td class="usual">No common tool</td><td class="rc"><span class="yes">✓</span></td></tr>
+    </tbody></table></div>
+  <div class="cmp-sum" data-stagger>
+    <div><b>1 install</b><span>instead of a folder of separate utilities to download and keep updated</span></div>
+    <div><b>Windows + Mac</b><span>the same tools and reports on both - many single-purpose tools are Windows-only</span></div>
+    <div><b>Plain words</b><span>every result explained for customers, not just raw numbers</span></div>
+  </div>
+  <p class="fine">Product names are trademarks of their owners and are listed only as common alternatives for each job. RigCheck is not affiliated with them.</p>
 </div></section>
 
 <!-- TOUR -->
-<section id="tour" class="alt"><div class="wrap">
-  <div class="sec-head rv"><span class="eyebrow">How it works</span><h2>From "what's wrong with it?" to a signed report.</h2></div>
+<section id="tour"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow rv">How it works</span><h2 class="rv">From "what's wrong with it?"<br><span class="muted">to a signed report.</span></h2></div>
   <div class="story">
     <div class="pin"><div class="screen">
       <img class="on" src="img/v36-home.webp" alt="Live dashboard" loading="lazy">
@@ -65,55 +120,38 @@
       <img src="img/v36-ba.webp" alt="Before and after" loading="lazy">
       <img src="img/app-report.webp" alt="Health report" loading="lazy">
     </div></div>
-    <div class="steps2" style="position:relative">
+    <div class="steps2">
       <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
-      <div class="step2 on"><div class="num">01 · SEE</div><h3>Everything about the machine, live.</h3><p>Processor, memory, drives, battery and network the moment you open RigCheck - with a health ring that tells you at a glance if something needs a look.</p></div>
-      <div class="step2"><div class="num">02 · FIND</div><h3>Pick the problem. Get the cause.</h3><p>Slow, crashing, freezing, hot, battery draining? The Problem solver runs the right checks and lists the most likely causes - most likely first, with what to do.</p></div>
-      <div class="step2"><div class="num">03 · FIX</div><h3>Fix it - and show the difference.</h3><p>Repair system files, clean junk and duplicates, turn off startup apps and services. Before &amp; after measures the PC around the service so the customer sees what they paid for.</p></div>
-      <div class="step2"><div class="num">04 · PROVE</div><h3>One score. One grade. Your name on it.</h3><p>A full checkup becomes a PDF with an A / B / C grade, your shop logo, a QR code and a report code buyers can check.</p></div>
+      <div class="step2 on"><div class="num">01 — SEE</div><h3>The whole machine, live.</h3><p>Processor, memory, drives, battery and network the moment you open RigCheck, with a health ring that says if anything needs a look.</p></div>
+      <div class="step2"><div class="num">02 — FIND</div><h3>The cause, not just the symptom.</h3><p>The Problem solver runs the right checks for what the customer describes and ranks the likely causes, with the fix for each.</p></div>
+      <div class="step2"><div class="num">03 — FIX</div><h3>Repair - and measure it.</h3><p>Repair system files, clean junk, cut startup apps. Before &amp; after shows the customer exactly what improved.</p></div>
+      <div class="step2"><div class="num">04 — PROVE</div><h3>One grade. Your name on it.</h3><p>A PDF with an A / B / C grade, your logo, a QR code and a report code anyone can check.</p></div>
     </div>
   </div>
 </div></section>
 
-<!-- FIX TOOLS: horizontal scroll -->
+<!-- HORIZONTAL GALLERY -->
 <section id="fix" class="hs" style="--n:5">
   <div class="hs-pin">
-    <div class="wrap hs-head"><span class="eyebrow">New in 3.6 · Fix problems</span><h2>A repair bench, built in.</h2><p class="muted">Scroll to look around →</p></div>
+    <div class="wrap"><span class="eyebrow">Repair bench</span><h2>Built for the fix.</h2></div>
     <div class="hs-track">
-      <article class="hs-card"><img src="img/v36-solver.webp" alt="Problem solver" loading="lazy"><div><b>Problem solver</b><p>Choose what's wrong - slow, crashes, freezes, battery, Wi-Fi, disk full - and get the likely causes with fixes.</p></div></article>
-      <article class="hs-card"><img src="img/v36-bsod.webp" alt="Blue screen analyzer" loading="lazy"><div><b>Blue screen analyzer</b><p>Every blue screen and sudden shutdown, the stop code in plain English, and the drivers found in the crash dump.</p></div></article>
-      <article class="hs-card"><img src="img/v36-files.webp" alt="File cleanup" loading="lazy"><div><b>File cleanup</b><p>Exact duplicate files, empty folders, old downloads and the Recycle Bin. Nothing is deleted until you tick it.</p></div></article>
-      <article class="hs-card"><img src="img/v36-timeline.webp" alt="Health timeline" loading="lazy"><div><b>Health timeline</b><p>Free space, memory, battery and health score day by day - compare with last week and last month.</p></div></article>
-      <article class="hs-card"><img src="img/v36-ba.webp" alt="Before and after" loading="lazy"><div><b>Before &amp; after</b><p>Measure before you start, measure when you finish, hand the customer a PDF of what improved.</p></div></article>
+      <article class="hs-card"><img src="img/v36-solver.webp" alt="Problem solver" loading="lazy"><div><b>Problem solver</b><p>Slow, crashes, freezes, battery, Wi-Fi, disk full - likely causes with fixes.</p></div></article>
+      <article class="hs-card"><img src="img/v36-bsod.webp" alt="Blue screen analyzer" loading="lazy"><div><b>Blue screen analyzer</b><p>Every crash, the stop code in plain English and the drivers in the dump.</p></div></article>
+      <article class="hs-card"><img src="img/v36-files.webp" alt="File cleanup" loading="lazy"><div><b>File cleanup</b><p>Exact duplicates, empty folders, old downloads. Nothing goes until you tick it.</p></div></article>
+      <article class="hs-card"><img src="img/v36-timeline.webp" alt="Health timeline" loading="lazy"><div><b>Health timeline</b><p>Space, memory, battery and score - today vs last week vs last month.</p></div></article>
+      <article class="hs-card"><img src="img/v36-inventory.webp" alt="Inventory" loading="lazy"><div><b>Inventory</b><p>Every PC you ever checked, with specs and scores, ready for Excel.</p></div></article>
     </div>
     <div class="wrap"><div class="hs-bar"><i></i></div></div>
   </div>
 </section>
 
-<!-- FEATURES -->
-<section id="features" class="alt"><div class="wrap">
-  <div class="sec-head rv"><span class="eyebrow">Everything in one app</span><h2>Stop juggling ten utilities.</h2>
-    <p>RigCheck runs the tests technicians actually use and explains every result in plain words.</p></div>
-  <div class="grid g3" data-stagger>
-    <div class="card feat"><div class="ic">💽</div><h3>Drive &amp; battery health</h3><p>S.M.A.R.T. life left, temperature and bad sectors. Real battery capacity, charge cycles and wear history.</p></div>
-    <div class="card feat"><div class="ic">🔥</div><h3>Stress tests</h3><p>CPU, GPU and memory under full load - catches overheating, throttling and unstable hardware.</p></div>
-    <div class="card feat"><div class="ic">🩺</div><h3>Problem solver</h3><p>Pick the symptom, get the cause. Blue screens, failed updates and error logs explained.</p></div>
-    <div class="card feat"><div class="ic">🛠️</div><h3>Repair tools</h3><p>System file repair (SFC / DISM), restore points, services, startup apps and driver updates.</p></div>
-    <div class="card feat"><div class="ic">🧹</div><h3>Clean up</h3><p>Junk cleaner, duplicate finder, empty folders, old downloads, uninstaller with leftovers.</p></div>
-    <div class="card feat"><div class="ic">🪟</div><h3>Set up a PC</h3><p>Windows 11 readiness, the original Windows key from the BIOS, and 20 popular apps installed in one go.</p></div>
-    <div class="card feat"><div class="ic">🛡️</div><h3>Security</h3><p>Antivirus, firewall, BitLocker / FileVault, Secure Boot, TPM - and every crash in the last 90 days.</p></div>
-    <div class="card feat"><div class="ic">♻️</div><h3>Erase &amp; recover</h3><p>Certified secure erase before you sell, and data recovery when something was deleted by mistake.</p></div>
-    <div class="card feat"><div class="ic">⌨️</div><h3>Hands-on tests</h3><p>Keyboard, dead pixels, webcam, microphone, speakers, touchpad, Wi-Fi and internet speed.</p></div>
-  </div>
-</div></section>
-
 <!-- USED LAPTOP CHECK -->
-<section id="buyers"><div class="wrap grid g2">
-  <div class="shot rv l parallax" data-parallax="40"><img src="img/v36-buyer.webp" alt="Used laptop check" loading="lazy"></div>
-  <div><span class="eyebrow rv">Buying second-hand?</span><h2 class="rv">Don't pay until RigCheck says so.</h2>
-    <p class="muted rv" style="font-size:18px;margin-top:14px">Run it on the laptop with the seller next to you. It finds the tricks that get buyers cheated - then grades the machine A, B or C.</p>
+<section id="buyers"><div class="wrap split">
+  <div class="frame rv l parallax" data-parallax="40"><img src="img/v36-buyer.webp" alt="Used laptop check" loading="lazy"></div>
+  <div><span class="eyebrow rv">Buying used</span><h2 class="rv">Don't pay until it says so.</h2>
+    <p class="lede rv" style="margin-top:18px">Run it on the laptop with the seller next to you. It finds the tricks that get buyers cheated.</p>
     <ul class="ticks" data-ticks>
-      <li>Locked to someone else's Apple ID or Microsoft account</li>
+      <li>Still signed in to someone else's Apple ID or Microsoft account</li>
       <li>Still owned by a company (Autopilot, Intune, MDM)</li>
       <li>Graphics card renamed to look like a better one</li>
       <li>Scripts that fake the processor name</li>
@@ -122,121 +160,109 @@
     </ul></div>
 </div></section>
 
-<!-- BEFORE & AFTER: numbers move as you scroll -->
-<section class="ba alt"><div class="wrap grid g2">
+<!-- BEFORE & AFTER -->
+<section style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap split">
   <div><span class="eyebrow rv">Before &amp; after</span><h2 class="rv">Show customers what they paid for.</h2>
-    <p class="muted rv" style="font-size:18px;margin-top:14px">Save a snapshot before the service, another after. RigCheck lines them up and makes a PDF - the easiest upsell in the shop.</p></div>
-  <div class="ba-viz card" data-ba>
-    <div class="ba-top"><span>Before</span><span class="ba-arrow">→</span><span>After</span></div>
-    <div class="ba-row" data-from="68" data-to="86" data-fmt="n" data-good="up"><span>Health score</span><b></b><i><s></s></i></div>
-    <div class="ba-row" data-from="71" data-to="39" data-fmt="s" data-good="down" data-max="80"><span>Windows start time</span><b></b><i><s></s></i></div>
-    <div class="ba-row" data-from="12.6" data-to="0.4" data-fmt="gb" data-good="down" data-max="14"><span>Junk files</span><b></b><i><s></s></i></div>
-    <div class="ba-row" data-from="14" data-to="5" data-fmt="n" data-good="down" data-max="16"><span>Apps at start-up</span><b></b><i><s></s></i></div>
-    <div class="ba-row" data-from="78" data-to="49" data-fmt="pct" data-good="down"><span>Memory in use</span><b></b><i><s></s></i></div>
+    <p class="lede rv" style="margin-top:18px">Snapshot before the service, snapshot after. RigCheck lines them up and makes a PDF - the easiest upsell in the shop.</p></div>
+  <div class="ba-viz rv r" data-ba>
+    <div class="ba-top"><span>Before</span><span>→</span><span>After</span></div>
+    <div class="ba-row" data-from="68" data-to="86" data-fmt="n"><span>Health score</span><b></b><i><s></s></i></div>
+    <div class="ba-row" data-from="71" data-to="39" data-fmt="s" data-max="80"><span>Windows start time</span><b></b><i><s></s></i></div>
+    <div class="ba-row" data-from="12.6" data-to="0.4" data-fmt="gb" data-max="14"><span>Junk files</span><b></b><i><s></s></i></div>
+    <div class="ba-row" data-from="14" data-to="5" data-fmt="n" data-max="16"><span>Apps at start-up</span><b></b><i><s></s></i></div>
+    <div class="ba-row" data-from="78" data-to="49" data-fmt="pct"><span>Memory in use</span><b></b><i><s></s></i></div>
   </div>
 </div></section>
 
 <!-- SHOPS -->
-<section id="shops"><div class="wrap grid g2">
-  <div class="rv l"><span class="eyebrow">For repair shops &amp; refurbishers</span><h2>Run your shop from one app.</h2>
-    <p class="muted" style="font-size:18px;margin-top:14px">Every checkup is saved, every customer remembered, every report carries your name.</p>
-    <ul class="list">
-      <li><b>Your logo, shop name and phone</b> on every report</li>
-      <li><b>A / B / C grade</b>, QR code and report code buyers can check</li>
+<section id="shops"><div class="wrap split">
+  <div><span class="eyebrow rv">For repair shops</span><h2 class="rv">Run the shop from one window.</h2>
+    <ul class="list rv">
+      <li><b>Your logo, name and phone</b> on every report and certificate</li>
+      <li><b>QR code and report code</b> buyers can check</li>
       <li><b>Customers</b> with their computers and every visit</li>
-      <li><b>Inventory</b> of every PC you checked - export to Excel</li>
-      <li><b>USB portable mode</b> - your license and reports travel on a stick</li>
-      <li><b>Batch mode</b> - check a whole room of PCs, one report each</li>
+      <li><b>Inventory</b> of every PC you checked, export to Excel</li>
+      <li><b>USB portable mode</b> - your licence and reports travel on a stick</li>
+      <li><b>Batch mode</b> - one report per PC for a whole room</li>
     </ul></div>
-  <div class="stack">
-    <div class="shot parallax" data-parallax="-30"><img src="img/v36-inventory.webp" alt="Inventory of checked computers" loading="lazy"></div>
-    <div class="fan small"><img class="p1" src="img/report-free.webp" alt="Free report" loading="lazy"><img class="p2" src="img/report-pro.webp" alt="Pro report with your shop name" loading="lazy"></div>
-  </div>
+  <div class="fan"><img class="p1" src="img/report-free.webp" alt="Free report" loading="lazy"><img class="p2" src="img/report-pro.webp" alt="Report with your shop name" loading="lazy"></div>
 </div></section>
 
-<!-- ERASE -->
-<section id="erase" class="alt"><div class="wrap grid g2">
-  <div class="erase-art rv z"><img src="img/cert.webp" alt="Data Erasure Certificate" loading="lazy"><div class="scan"></div><div class="badge2">✓ Verified</div></div>
-  <div class="rv r"><span class="eyebrow">Secure erase</span><h2>Wipe it. Prove it. Sell it.</h2>
-    <p class="muted" style="font-size:18px;margin-top:14px">Before a computer or drive changes hands, erase the old owner's data so it can never be recovered - and hand over a certificate.</p>
-    <ul class="list">
-      <li>NIST SP 800-88 Clear, 2-pass or 3-pass overwrite</li>
-      <li><b>Read-back verification</b> - every certificate tells the truth</li>
-      <li><b>Data Erasure Certificate</b> with serial number, QR code and your company name</li>
+<!-- ERASE + RECOVERY -->
+<section style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap split">
+  <div class="cert rv z"><img src="img/cert.webp" alt="Data erasure certificate" loading="lazy"><div class="scan"></div></div>
+  <div><span class="eyebrow rv">Erase &amp; recover</span><h2 class="rv">Wipe it. Prove it.<br><span class="muted">Or bring it back.</span></h2>
+    <ul class="list rv">
+      <li><b>NIST SP 800-88</b> clear, 2-pass or 3-pass overwrite</li>
+      <li><b>Read-back verified</b> certificate with serial number and QR code</li>
       <li>The system drive is always protected</li>
+      <li><b>Data recovery</b> for photos, videos and documents - read-only, the drive is never changed</li>
     </ul></div>
 </div></section>
 
-<!-- RECOVERY -->
-<section id="recovery"><div class="wrap grid g2">
-  <div class="rv l"><span class="eyebrow">Data recovery</span><h2>Deleted it? Formatted it? Get it back.</h2>
-    <p class="muted" style="font-size:18px;margin-top:14px">RigCheck reads the drive sector by sector and finds photos, videos and documents by their file signatures - even after a quick format.</p>
-    <ul class="list">
-      <li>JPG, PNG, HEIC · MP4, MOV · PDF, Word, Excel, PowerPoint</li>
-      <li>USB sticks, SD / camera cards and hard disks</li>
-      <li><b>Read-only</b> - the drive is never changed</li>
-      <li>Free: scan, preview and recover 5 files</li>
-    </ul></div>
-  <div class="shot rv r parallax" data-parallax="30" style="margin:0"><img src="img/app-recovery.webp" alt="Data recovery" loading="lazy"></div>
-</div></section>
-
-<!-- PRICING (coming soon) -->
-<section id="pricing" class="alt"><div class="wrap">
-  <div class="sec-head rv"><span class="eyebrow">Pricing</span><h2>Start free. Pro is coming soon.</h2>
-    <p>Online checkout opens soon. Until then, every Pro feature is free for 14 days in the app - no card, no account.</p></div>
-  <div class="plans soon-plans" data-stagger>
-    <div class="plan"><h3>Free</h3><div class="price">$0</div><div class="who">For checking your own computer</div><ul>
-      <li>All hardware checks and the health score</li><li>Problem solver (top results)</li><li>Cleaner, uninstaller, startup apps</li><li>PDF report with watermark</li><li>Data recovery: scan + 5 files</li><li class="no">Repair tools, shop tools</li></ul>
+<!-- PRICING -->
+<section id="pricing"><div class="wrap">
+  <div class="sec-head center"><span class="eyebrow rv">Pricing</span><h2 class="rv">Free to start. Pro is coming soon.</h2>
+    <p class="lede rv">Online checkout opens soon. Until then, every Pro feature is free for 14 days inside the app - no card, no account.</p></div>
+  <div class="plans" data-stagger>
+    <div class="plan"><h3>Free</h3><div class="price">$0</div><div class="who">For your own computer</div><ul>
+      <li>All hardware checks &amp; health score</li><li>Problem solver (top results)</li><li>Cleaner, uninstaller, startup apps</li><li>PDF report with watermark</li><li>Recovery: scan + 5 files</li><li class="no">Repair &amp; shop tools</li></ul>
       <a class="btn" href="#download">Download</a></div>
-    <div class="plan"><span class="tag soon-tag">COMING SOON</span><h3>Personal</h3><div class="price">$19 <small>one-time</small></div><div class="who">1 computer, lifetime</div><ul>
-      <li>Everything in Free</li><li>Full problem solver &amp; repair tools</li><li>Secure erase + certificates</li><li>Unlimited data recovery</li><li>Health timeline, before &amp; after</li></ul>
+    <div class="plan"><span class="tag">COMING SOON</span><h3>Personal</h3><div class="price">$19 <small>one-time</small></div><div class="who">1 computer, lifetime</div><ul>
+      <li>Everything in Free</li><li>Full problem solver &amp; repair tools</li><li>Secure erase + certificates</li><li>Unlimited data recovery</li><li>Timeline, before &amp; after</li></ul>
       <span class="btn soon">Coming soon</span></div>
-    <div class="plan best"><span class="tag">BEST FOR SHOPS · COMING SOON</span><h3>Pro</h3><div class="price">$49 <small>/ year</small></div><div class="who">3 computers - repair shops, refurbishers, resellers</div><ul>
-      <li>Everything in Personal</li><li><b>Your logo &amp; shop name on every report</b></li><li><b>A/B/C grade, QR code, inspection PDF</b></li><li>Customers, inventory, Excel export</li><li>USB portable &amp; batch mode</li></ul>
+    <div class="plan best"><span class="tag">BEST FOR SHOPS · SOON</span><h3>Pro</h3><div class="price">$49 <small>/ year</small></div><div class="who">3 computers - shops &amp; resellers</div><ul>
+      <li>Everything in Personal</li><li>Your logo &amp; name on reports</li><li>A/B/C grade, QR, inspection PDF</li><li>Customers, inventory, Excel</li><li>USB portable &amp; batch mode</li></ul>
       <span class="btn primary soon">Coming soon</span></div>
-    <div class="plan"><span class="tag soon-tag">COMING SOON</span><h3>Technician</h3><div class="price">$99 <small>/ year</small></div><div class="who">10 computers - teams, IT services</div><ul>
-      <li>Everything in Pro</li><li><b>Use on 10 computers</b></li><li>Early access to new features</li><li>Priority support</li></ul>
+    <div class="plan"><span class="tag">COMING SOON</span><h3>Technician</h3><div class="price">$99 <small>/ year</small></div><div class="who">10 computers - IT teams</div><ul>
+      <li>Everything in Pro</li><li>Use on 10 computers</li><li>Early access to new features</li><li>Priority support</li></ul>
       <span class="btn soon">Coming soon</span></div>
   </div>
-  <p class="note"><b>Want Pro now?</b> Download RigCheck and press "Start 14-day free trial" on the Pro page.</p>
+  <p class="note">Want Pro today? Download RigCheck and press <b>Start 14-day free trial</b> on the Pro page.</p>
 </div></section>
 
 <!-- DOWNLOAD -->
-<section id="download"><div class="wrap">
-  <div class="sec-head rv"><span class="eyebrow">Download</span><h2>Free download - version <span data-ver>3.6</span></h2>
-    <p>Windows may show "Windows protected your PC" the first time - click <b>More info → Run anyway</b>. On Mac, click <b>Done</b>, then <b>Open Anyway</b> in Privacy &amp; Security (<a href="install.html#mac">how</a>). <a href="install.html">Install guide</a>.</p></div>
+<section id="download" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="sec-head center"><span class="eyebrow rv">Download</span><h2 class="rv">Version <span data-ver>3.6</span>. Free.</h2>
+    <p class="lede rv">Windows may say "Windows protected your PC" the first time - click <b>More info → Run anyway</b>. On Mac, use <b>Open Anyway</b> in Privacy &amp; Security (<a href="install.html#mac">how</a>).</p></div>
   <div class="dl" data-stagger>
-    <div class="card" data-os="windows"><div class="os">Windows <span class="badge">Recommended</span></div><div class="meta">Installer for Windows 10 and 11 (64-bit). Updates itself from inside the app.</div><a class="btn primary" data-dl="windowsSetup">Download installer (.exe)</a>
-      <a class="small" data-dl="windowsPortable" style="text-align:center">or the portable .exe - runs from a USB stick</a></div>
+    <div class="card" data-os="windows"><div class="os">Windows <span class="badge">RECOMMENDED</span></div><div class="meta">Installer for Windows 10 and 11 (64-bit). Updates itself from inside the app.</div><a class="btn primary" data-dl="windowsSetup">Download installer</a>
+      <a class="small" data-dl="windowsPortable" style="text-align:center">or the portable .exe for a USB stick</a></div>
     <div class="card" data-os="mac"><div class="os">macOS</div><div class="meta">Apple Silicon (M1 - M4). First open: System Settings → Privacy &amp; Security → Open Anyway.</div><a class="btn primary" data-dl="mac">Download .dmg</a></div>
   </div>
 </div></section>
 
 <!-- FAQ -->
-<section id="faq" class="alt"><div class="wrap" style="max-width:820px">
-  <div class="sec-head rv"><span class="eyebrow">FAQ</span><h2>Questions</h2></div>
-  <div data-stagger>
+<section id="faq"><div class="wrap">
+  <div class="sec-head center"><span class="eyebrow rv">FAQ</span><h2 class="rv">Questions.</h2></div>
+  <div class="faq" data-stagger>
   <details><summary>Does RigCheck send my data anywhere?</summary><p>No. Every test runs on the computer itself and nothing is uploaded. The app only goes online for the speed test, lookups you start, and a small check for new versions.</p></details>
   <details><summary>When can I buy Pro?</summary><p>Online checkout opens soon. Until then you can use every Pro feature free for 14 days - open the Pro page in the app and press "Start 14-day free trial".</p></details>
-  <details><summary>Does the Problem solver use AI or the internet?</summary><p>No. It runs RigCheck's own checks on the computer and matches the results against known causes - it works fully offline.</p></details>
-  <details><summary>Will the repair tools delete my files?</summary><p>No. File cleanup only moves the files you tick to the Recycle Bin, and always keeps one copy of each duplicate. System repair uses Microsoft's own SFC and DISM tools.</p></details>
+  <details><summary>Does the Problem solver use AI or the internet?</summary><p>No. It runs RigCheck's own checks on the computer and matches the results against known causes - fully offline.</p></details>
+  <details><summary>Will cleanup delete my files?</summary><p>Only what you tick, and only to the Recycle Bin. One copy of every duplicate is always kept. System repair uses Microsoft's own SFC and DISM tools.</p></details>
   <details><summary>Why does Windows say "Windows protected your PC"?</summary><p>SmartScreen shows this for apps from smaller developers until they build download reputation. Click <b>More info → Run anyway</b>.</p></details>
-  <details><summary>Is secure erase really permanent?</summary><p>Yes. Every sector is overwritten and read back to verify. Erased data can't be recovered by RigCheck or any other recovery tool. The system drive is always protected.</p></details>
-  <details><summary>Can it recover files from a laptop's internal SSD?</summary><p>Usually not - SSDs erase deleted data in the background (TRIM). Recovery works best on USB sticks, SD cards and hard disks. The free scan shows every file first.</p></details>
+  <details><summary>Is secure erase really permanent?</summary><p>Yes. Every sector is overwritten and read back to verify. The system drive is always protected.</p></details>
   </div>
 </div></section>
 
-<section class="final"><div class="orb a" style="left:30%;top:-200px;opacity:.35"></div><div class="wrap rv" style="position:relative">
-  <h2>Check your next computer<br><span class="gold">before you pay for it.</span></h2>
-  <p class="muted" style="font-size:18px;margin:18px 0 28px">Free forever for personal use. Every Pro feature free for 14 days.</p>
+<section class="final"><div class="wrap rv">
+  <h2>Check your next PC<br><span class="grad">before you pay for it.</span></h2>
+  <p class="lede" style="margin:22px auto 34px">Free for personal use. Every Pro feature free for 14 days.</p>
   <a class="btn primary big" data-main-dl href="#download">Download free</a>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-  <a class="brand" href="#" style="font-size:18px"><img src="img/icon.png" alt="" style="width:26px;height:26px"><span>Rig<em>Check</em></span></a>
+  <a class="brand" href="#" style="font-size:16px"><img src="img/icon.png" alt="" style="width:24px;height:24px"><span>Rig<em>Check</em></span></a>
   <span>© <span data-year>2026</span> Zwe Htet Aung (Ko ZHA)</span>
   <div class="right"><a href="install.html">Install guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a data-email data-fallback="">Contact</a></div>
 </div></footer>
+<script>
+document.querySelectorAll(".cmp tbody tr").forEach((r, k) => r.style.setProperty("--k", k));
+// bento tiles: soft gold light follows the mouse
+document.querySelectorAll(".tile").forEach(t => t.addEventListener("pointermove", e => {
+  const r = t.getBoundingClientRect(); t.style.setProperty("--mx", (e.clientX - r.left) + "px"); t.style.setProperty("--my", (e.clientY - r.top) + "px");
+}));
+</script>
 </body>
 </html>
