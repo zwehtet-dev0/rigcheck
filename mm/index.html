@@ -7,7 +7,7 @@
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css"><script src="../config.js"></script>
+<link rel="stylesheet" href="../style.css?v=36"><script src="../config.js"></script>
 <style>
 body{font-family:"Noto Sans Myanmar",var(--sans,system-ui),sans-serif;line-height:1.75}
 h1,h2,h3{font-family:"Noto Sans Myanmar",var(--serif),serif;line-height:1.5}
@@ -42,6 +42,8 @@ input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(224,
 .hp{position:absolute;left:-5000px}
 .done{text-align:center;padding:30px 18px}
 .done .big{font-size:46px}
+.soon-note{margin:22px auto 0;max-width:680px;padding:14px 18px;border-radius:16px;border:1px solid rgba(227,176,75,.4);background:rgba(227,176,75,.08);color:var(--text);font-size:15px}
+.btn.soon{opacity:.6}
 </style>
 </head>
 <body>
@@ -123,6 +125,12 @@ input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(224,
   $('#cpPhone').onclick = () => { navigator.clipboard?.writeText((M.kpayPhone||'').replace(/\s/g,'')); $('#cpPhone').textContent = 'Copied'; };
 
   const ready = !!(M.orderApi && M.kpayPhone);
+  if (!ready) {   // buying opens later: say so up front and on every plan
+    document.querySelectorAll('.plan.pick .btn').forEach(b => { b.textContent = 'မကြာခင် ဖွင့်ပါမယ်'; b.classList.add('soon'); });
+    const n = document.createElement('div'); n.className = 'soon-note';
+    n.innerHTML = 'KPay နဲ့ ဝယ်ယူခြင်းကို <b>မကြာခင် ဖွင့်ပါမယ်</b>။ အခုလောလောဆယ် RigCheck ကို download လုပ်ပြီး Pro page မှာ <b>၁၄ ရက် အခမဲ့</b> စမ်းသုံးနိုင်ပါတယ်။';
+    document.querySelector('.mmhero p').after(n);
+  }
   const msg = (t, ok) => $('#fMsg').innerHTML = t ? `<div class="msg ${ok?'ok':'bad'}">${t}</div>` : '';
   if (!ready) { $('#fGo').disabled = true; $('#fGo').textContent = 'မကြာခင် ဖွင့်ပါမယ်'; msg('KPay နဲ့ ဝယ်ယူခြင်းကို မကြာခင် ဖွင့်ပါမယ်။ ယခု App ထဲမှာ Pro ကို ၁၄ ရက် အခမဲ့ စမ်းသုံးနိုင်ပါတယ်။'); }
 
