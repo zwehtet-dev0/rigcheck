@@ -1,19 +1,19 @@
 {
-  "version": "3.6.4",
-  "notes": "Faster uninstaller with real app icons, tidier buttons",
+  "version": "3.6.5",
+  "notes": "Safer license activation",
   "downloads": {
     "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
     "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg"
   },
   "files": {
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.4/RigCheck-mac.dmg",
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.4/RigCheck-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.4/RigCheck-windows.exe"
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.5/RigCheck-mac.dmg",
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.5/RigCheck-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.5/RigCheck-windows.exe"
   },
   "sha256": {
-    "mac": "94bf381cd0f916f68ca2439e9b33051e47c74e856adda8030697fae0d0f55a9e",
-    "windows_setup": "9adf6e01082d9f3bcdee1a1bec2d1d1bde4192216e31d972dbfdec5f5a397aea",
-    "windows_portable": "c1a67112e624e84eac96e4240c665edf8ae33dcd36401965dfcb007562079671"
+    "mac": "8587ca133959a55d4295f592d2d5b9c71e36fdf996045d99512f4ce3423f310c",
+    "windows_setup": "94f6d87daa2b7465a0dae75b8d390f8eeb106e14106a45c5080200af0d8a2ba3",
+    "windows_portable": "6d76430e145361b8f7ca3ec0e28557e7845be3193fef371a5d487ffd97205a8c"
   },
   "revoked": []
 }
