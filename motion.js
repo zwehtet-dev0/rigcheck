@@ -51,8 +51,14 @@
     el.innerHTML = el.textContent.trim().split(/\s+/).map(w => `<span class="sw">${w}</span>`).join(" ");
     words.push([el, [...el.querySelectorAll(".sw")]]);
   });
-  // horizontal gallery pinned while you scroll down
-  const hs = $$(".hs").map(sec => ({sec, track: sec.querySelector(".hs-track"), bar: sec.querySelector(".hs-bar i")}));
+  // auto-scrolling gallery: copy the cards once so the loop has no gap; hover or touch pauses it
+  $$(".hs-view").forEach(view => {
+    const track = view.querySelector(".hs-track"), cards = [...track.children];
+    cards.forEach(c => { const d = c.cloneNode(true); d.setAttribute("aria-hidden", "true"); track.appendChild(d); });
+    track.style.setProperty("--dur", cards.length * 9 + "s");
+    view.addEventListener("touchstart", () => view.classList.add("hold"), {passive: true});
+    view.addEventListener("touchend", () => setTimeout(() => view.classList.remove("hold"), 1500), {passive: true});
+  });
   // checklist ticks one by one
   const ticks = $$("[data-ticks]").map(ul => [ul, [...ul.children]]);
   // before & after numbers move with the scroll
@@ -63,16 +69,6 @@
   const scrub = () => {
     words.forEach(([el, ws]) => { const p = reduce ? 1 : prog(el, 0.85, 0.35), n = p * ws.length;
       ws.forEach((w, i) => w.style.opacity = (0.16 + 0.84 * Math.min(1, Math.max(0, n - i))).toFixed(2)); });
-    hs.forEach(({sec, track, bar}) => {
-      if (!track) return;
-      if (narrow.matches || reduce) { track.style.transform = ""; return; }
-      const r = sec.getBoundingClientRect(), total = sec.offsetHeight - innerHeight, p = Math.min(1, Math.max(0, -r.top / Math.max(1, total)));
-      const dist = Math.max(0, track.scrollWidth - innerWidth);
-      track.style.transform = `translate3d(${(-dist * p).toFixed(1)}px,0,0)`;
-      if (bar) bar.style.transform = `scaleX(${p.toFixed(3)})`;
-      [...track.children].forEach(c => { const cr = c.getBoundingClientRect(), mid = (cr.left + cr.width / 2) / innerWidth;
-        c.style.setProperty("--f", Math.max(0, 1 - Math.abs(mid - 0.5) * 1.3).toFixed(3)); });
-    });
     ticks.forEach(([ul, li]) => { const p = reduce ? 1 : prog(ul, 0.85, 0.4); li.forEach((x, i) => x.classList.toggle("on", p * li.length > i + 0.2)); });
     ba.forEach(([box, rows]) => { const p = reduce ? 1 : prog(box, 0.8, 0.3), e = 1 - Math.pow(1 - p, 3);
       box.classList.toggle("done", p >= 1);
