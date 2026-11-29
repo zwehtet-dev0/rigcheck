@@ -14,5 +14,6 @@
     "mac": "5dd2ed32f76091ca622ccc5462cefce34489a48ceb53d7ed13658dac3d220a86",
     "windows_setup": "04497f10de4ce0fd637af8af61b2d90f0d40074adf886eccdda8b6277aca8a79",
     "windows_portable": "608d814613063d15afc17ed8020c53547b651221352d6dd5d625184400a18e77"
-  }
+  },
+  "revoked": []
 }
