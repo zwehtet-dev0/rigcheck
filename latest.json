@@ -1,18 +1,18 @@
 {
-  "version": "3.5.0",
-  "notes": "Used laptop check and a simpler sidebar with search",
+  "version": "3.6.0",
+  "notes": "Problem solver, system repair, file cleanup, health timeline, before & after, and shop tools",
   "downloads": {
     "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
     "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg"
   },
   "files": {
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.5.0/RigCheck-mac.dmg",
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.5.0/RigCheck-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.5.0/RigCheck-windows.exe"
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.0/RigCheck-mac.dmg",
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.0/RigCheck-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.0/RigCheck-windows.exe"
   },
   "sha256": {
-    "mac": "c4ca787f384d8529a1c1f85704468e8f57e184d10927170e6e3df31bf11ffdc7",
-    "windows_setup": "0a506d0965f6df474718dff250601b220752b99b53f3d8b449e48b72e3bc4c4c",
-    "windows_portable": "3e416ab50e1dc186d255c783e873b25b2b030be9f9a04201812eb14267468b50"
+    "mac": "fbb6a87f912923b34f78fce6fab9616819b6d9dbfe71b3da6f779576f7bd18ed",
+    "windows_setup": "971fbe0c6a0ab2f86b3e3976d9946b10af6f2f0326a7fb08b59da6e629409e31",
+    "windows_portable": "a57518510df00f809f0d9431d26df6d43007a3d4774de9c3792d1eed70592790"
   }
 }
