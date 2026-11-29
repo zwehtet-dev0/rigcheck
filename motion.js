@@ -51,13 +51,31 @@
     el.innerHTML = el.textContent.trim().split(/\s+/).map(w => `<span class="sw">${w}</span>`).join(" ");
     words.push([el, [...el.querySelectorAll(".sw")]]);
   });
-  // auto-scrolling gallery: copy the cards once so the loop has no gap; hover or touch pauses it
-  $$(".hs-view").forEach(view => {
-    const track = view.querySelector(".hs-track"), cards = [...track.children];
-    cards.forEach(c => { const d = c.cloneNode(true); d.setAttribute("aria-hidden", "true"); track.appendChild(d); });
-    track.style.setProperty("--dur", cards.length * 9 + "s");
-    view.addEventListener("touchstart", () => view.classList.add("hold"), {passive: true});
-    view.addEventListener("touchend", () => setTimeout(() => view.classList.remove("hold"), 1500), {passive: true});
+  // stacked carousel: middle card in front, turns every few seconds; arrows, dots, swipe; hover pauses
+  $$(".hs").forEach(sec => {
+    const view = sec.querySelector(".hs-view"), cards = [...view.querySelectorAll(".hs-card")], n = cards.length;
+    const dotsBox = sec.querySelector(".hs-dots");
+    const dots = cards.map((_, i) => { const d = document.createElement("i"); d.onclick = () => go(i); dotsBox.appendChild(d); return d; });
+    let cur = 0, timer = 0, hover = false;
+    const draw = () => cards.forEach((c, i) => {
+      let d = i - cur; if (d > n / 2) d -= n; if (d < -n / 2) d += n;
+      const k = Math.abs(d);
+      c.style.setProperty("--d", d); c.style.setProperty("--s", (1 - 0.14 * k).toFixed(2)); c.style.setProperty("--k", k);
+      c.style.zIndex = 10 - k; c.style.visibility = k > 2 ? "hidden" : "";
+      c.classList.toggle("on", k === 0); c.setAttribute("aria-hidden", k ? "true" : "false");
+      dots[i].classList.toggle("on", k === 0);
+    });
+    const go = i => { cur = (i + n) % n; draw(); restart(); };
+    const restart = () => { clearInterval(timer); if (!reduce && !hover) timer = setInterval(() => { cur = (cur + 1) % n; draw(); }, 3800); };
+    cards.forEach((c, i) => c.addEventListener("click", () => { if (i !== cur) go(i); }));
+    sec.querySelectorAll("[data-hs]").forEach(b => b.onclick = () => go(cur + +b.dataset.hs));
+    view.addEventListener("mouseenter", () => { hover = true; clearInterval(timer); });
+    view.addEventListener("mouseleave", () => { hover = false; restart(); });
+    let x0 = null;
+    view.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, {passive: true});
+    view.addEventListener("touchend", e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1)); }, {passive: true});
+    draw(); restart();
   });
   // checklist ticks one by one
   const ticks = $$("[data-ticks]").map(ul => [ul, [...ul.children]]);
