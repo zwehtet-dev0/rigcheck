@@ -304,3 +304,10 @@ footer a{color:var(--ink3);text-decoration:none}footer a:hover{color:var(--ink)}
   .rv,.hero2 h1 .w,.hero2 .lede,.cta,.osline,.pill,.sw,.js .cmp tbody tr,.js .cmp .yes{opacity:1!important;transform:none!important}
   .tilt{transform:none!important}
 }
+
+/* screenshots keep their shape; on phones the feature tiles show the whole screenshot */
+.tilt img,.frame img{width:100%;height:auto}
+@media (max-width:860px){
+  .tile .shot{margin:20px -24px -24px;border:0;border-top:1px solid var(--line);border-radius:0}
+  .t-wide .shot img,.t-half .shot img{height:auto;object-fit:contain}
+}
