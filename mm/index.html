@@ -62,7 +62,19 @@ p.lede{margin:22px auto 0;color:var(--ink3);font-size:17px;max-width:500px;anima
 .note b{color:#cdced3;font-weight:500}
 .foot{position:fixed;bottom:18px;left:0;right:0;text-align:center;font-size:12px;color:var(--ink4)}
 .foot a{color:var(--ink4)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}h1 span,.fade,.tile{opacity:1!important;transform:none!important}}
+/* countdown: four keycap tiles, the number slides in when it changes */
+.cd{display:flex;justify-content:center;gap:12px;margin:30px auto 0;opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) .7s forwards;transform:translateY(12px)}
+.cd div{width:84px;padding:12px 0 10px;border-radius:14px;background:linear-gradient(180deg,#1d1e22,#111215);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.10),inset 0 1px 0 rgba(255,255,255,.14),inset 0 -3px 0 rgba(0,0,0,.5),0 20px 40px -18px rgba(0,0,0,.9)}
+.cd b{display:block;height:40px;overflow:hidden;font:600 36px/40px "JetBrains Mono",ui-monospace,monospace;color:#fff;font-variant-numeric:tabular-nums}
+.cd b span{display:block}
+.cd b span.in{animation:tick .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes tick{from{transform:translateY(-100%);opacity:0}to{transform:none;opacity:1}}
+.cd small{display:block;margin-top:6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink4)}
+.cd i{width:6px;align-self:center;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px rgba(var(--warm),.8);animation:blink 1s steps(1) infinite;display:none}
+.cd-when{margin-top:12px;font-size:12px;color:var(--ink4);opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) .8s forwards}
+@media (max-width:420px){.cd{gap:8px}.cd div{width:68px}.cd b{font-size:28px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}h1 span,.fade,.tile,.cd,.cd-when{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
@@ -71,10 +83,32 @@ p.lede{margin:22px auto 0;color:var(--ink3);font-size:17px;max-width:500px;anima
   <div class="tile"><img src="../img/icon-512.png?v=5" alt="VerdictPC"></div>
   <div class="pill fade" style="animation-delay:.15s"><b>VerdictPC</b><i></i>Polishing the new version</div>
   <h1 id="t"><span style="--i:0">We'll</span> <span style="--i:1">be</span> <span style="--i:2">back</span><br><em><span style="--i:3">on</span> <span style="--i:4">2</span> <span style="--i:5">December.</span></em></h1>
+  <div class="cd" id="cd" aria-live="polite">
+    <div><b id="cdD"><span>--</span></b><small>Days</small></div>
+    <div><b id="cdH"><span>--</span></b><small>Hours</small></div>
+    <div><b id="cdM"><span>--</span></b><small>Minutes</small></div>
+    <div><b id="cdS"><span>--</span></b><small>Seconds</small></div>
+  </div>
+  <p class="cd-when" id="cdWhen">Opens 2 December 2026 · 12:00 AM UAE time</p>
   <p class="lede fade">RigCheck has a new name. The website is getting its finishing touches - a new look, shop tools and a lot more are on the way.</p>
   <div class="bar fade"></div>
   <p class="note fade">Already using RigCheck? It is becoming <b>VerdictPC</b>. <b>The app keeps working as usual</b>, updates included.</p>
 </main>
 <div class="foot">© 2026 ZHA · <a href="../privacy.html">Privacy</a></div>
+<script>
+(() => {
+  const launch = Date.parse("2026-12-02T00:00:00+04:00");   // midnight, UAE time
+  const el = { D: document.getElementById("cdD"), H: document.getElementById("cdH"), M: document.getElementById("cdM"), S: document.getElementById("cdS") };
+  const set = (k, v) => { const s = String(v).padStart(2, "0"), cur = el[k].firstElementChild;
+    if (cur && cur.textContent === s) return; el[k].innerHTML = `<span class="in">${s}</span>`; };
+  const tick = () => {
+    let t = Math.max(0, Math.floor((launch - Date.now()) / 1000));
+    set("D", Math.floor(t / 86400)); set("H", Math.floor(t / 3600) % 24); set("M", Math.floor(t / 60) % 60); set("S", t % 60);
+    if (t === 0) { document.getElementById("cdWhen").textContent = "We're opening the doors - refresh in a moment."; clearInterval(timer); }
+  };
+  const timer = setInterval(tick, 1000); tick();
+  try { document.getElementById("cdWhen").title = "Your time: " + new Date(launch).toLocaleString(); } catch (e) {}
+})();
+</script>
 </body>
 </html>

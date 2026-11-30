@@ -9,7 +9,7 @@ window.RC = {
   },
   // checkout links from Polar (live). Empty = the Buy buttons show "Coming soon".
   checkout: { personal: "", pro: "", technician: "" },
-  supportEmail: "",          // e.g. support@rigcheck.app
+  supportEmail: "",          // e.g. support@verdictpc.app
   // Myanmar customers (mm/ page) - pay with KPay, key arrives by email after you approve
   mm: {
     orderApi: "",            // Google Apps Script web app URL (ends with /exec) - see shop-mm/README.md
