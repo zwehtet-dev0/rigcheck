@@ -1,9 +1,9 @@
-# RigCheck
+# VerdictPC
 
-**PC inspection, health reports and data recovery - in one offline app.**
-Developed by Zwe Htet Aung (Ko ZHA).
+**Check, fix and prove any PC - hardware checks, health reports and data recovery.**
+Developed by ZHA.
 
-- Website: https://zwehtet-dev0.github.io/rigcheck/
-- Download the latest version: [Releases](https://github.com/zwehtet-dev0/rigcheck/releases/latest)
+- Website: https://verdictpc.com
+- Releases: [GitHub Releases](https://github.com/zwehtet-dev0/rigcheck/releases) (VerdictPC was called RigCheck before version 3.7)
 
-This repository hosts the RigCheck website and the downloadable installers.
+This repository hosts the VerdictPC website and the downloadable installers.

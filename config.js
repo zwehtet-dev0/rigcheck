@@ -1,15 +1,12 @@
 // VerdictPC website settings - edit these, nothing else needs to change.
 window.RC = {
-  version: "3.6.5",
-  // where the installers are downloaded from (public releases)
-  download: {
-    windowsSetup:    "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",   // e.g. https://github.com/<user>/rigcheck/releases/latest/download/RigCheck-Setup.exe
-    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-windows.exe",   // .../RigCheck-windows.exe
-    mac:             "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg",   // .../RigCheck-mac.dmg
-  },
-  // checkout links from Polar (live). Empty = the Buy buttons show "Coming soon".
+  version: "3.7",
+  // installers (public releases). Empty = the buttons show "Coming soon". Fill in when VerdictPC 3.7 is released:
+  //   https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/<file>
+  download: { windowsSetup: "", windowsPortable: "", mac: "" },
+  // checkout links from Dodo Payments (live). Empty = the Buy buttons show "Coming soon".
   checkout: { personal: "", pro: "", technician: "" },
-  supportEmail: "",          // e.g. support@verdictpc.app
+  supportEmail: "support@verdictpc.com",
   // Myanmar customers (mm/ page) - pay with KPay, key arrives by email after you approve
   mm: {
     orderApi: "",            // Google Apps Script web app URL (ends with /exec) - see shop-mm/README.md
@@ -28,14 +25,14 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-buy]").forEach(a => {
     const u = RC.checkout[a.dataset.buy];
     if (u) a.href = u;
-    else { a.href = "#download"; a.textContent = "Coming soon - try it free"; a.classList.add("soon"); a.title = "Online checkout opens soon. Download VerdictPC and start the 14-day Pro trial."; }
+    else { a.href = "#download"; a.textContent = "Coming soon"; a.classList.add("soon"); a.title = "Online checkout opens soon."; }
   });
   document.querySelectorAll("[data-email]").forEach(a => {
     if (RC.supportEmail) { a.href = "mailto:" + RC.supportEmail; if (!a.textContent.trim()) a.textContent = RC.supportEmail; }
     else a.replaceWith(document.createTextNode(a.dataset.fallback || "the contact form"));
   });
   if (!Object.values(RC.checkout).some(Boolean))
-    document.querySelectorAll("[data-buynote]").forEach(e => e.textContent = "Online checkout opens soon. Every Pro feature is free for 14 days in the app - no card needed.");
+    document.querySelectorAll("[data-buynote]").forEach(e => e.textContent = "Online checkout opens soon. Every Pro feature will be free for 14 days in the app - no card needed.");
   // offer the right file for the visitor's computer
   const ua = navigator.userAgent, os = /Windows/i.test(ua) ? "windows" : /Mac OS X|Macintosh/i.test(ua) && !/iPhone|iPad/.test(ua) ? "mac" : null;
   const main = { windows: ["windowsSetup", "Download for Windows"], mac: ["mac", "Download for Mac"] }[os];

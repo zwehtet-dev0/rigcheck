@@ -1,4 +1,4 @@
-// RigCheck - scroll animations (no libraries). Respects "reduce motion".
+// VerdictPC - scroll animations (no libraries). Respects "reduce motion".
 (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
