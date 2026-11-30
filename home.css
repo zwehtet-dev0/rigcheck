@@ -402,3 +402,10 @@ footer a{color:var(--ink3);text-decoration:none}footer a:hover{color:var(--ink)}
   .hero2::before{width:900px}
   .js .rv.l:not(.in),.js .rv.r:not(.in){transform:translateY(24px)}
 }
+
+/* Monthly / Yearly switch */
+.bill{display:flex;gap:4px;width:max-content;margin:0 auto 34px;padding:4px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line2)}
+.bill button{font:inherit;font-size:14px;font-weight:600;color:var(--ink3,#9c9ca3);background:none;border:0;border-radius:999px;padding:9px 20px;cursor:pointer}
+.bill button[aria-pressed="true"]{background:#f4f4f6;color:#111}
+.bill em{font-style:normal;font-size:12px;color:#ff8a1f;margin-left:6px}
+.plan .per{font-size:13px;color:var(--ink3,#9c9ca3);margin:2px 0 6px;min-height:20px}

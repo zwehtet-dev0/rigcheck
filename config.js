@@ -5,7 +5,7 @@ window.RC = {
   //   https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/<file>
   download: { windowsSetup: "", windowsPortable: "", mac: "" },
   // checkout links from Dodo Payments (live). Empty = the Buy buttons show "Coming soon".
-  checkout: { personal: "", pro: "", technician: "" },
+  checkout: { personal: "", pro: "", technician: "", proMonthly: "", technicianMonthly: "" },
   supportEmail: "support@verdictpc.com",
   // Myanmar customers (mm/ page) - pay with KPay, key arrives by email after you approve
   mm: {
@@ -22,11 +22,21 @@ document.addEventListener("DOMContentLoaded", () => {
     const u = RC.download[a.dataset.dl];
     if (u) a.href = u; else { a.removeAttribute("href"); a.classList.add("soon"); a.textContent = "Coming soon"; }
   });
-  document.querySelectorAll("[data-buy]").forEach(a => {
-    const u = RC.checkout[a.dataset.buy];
-    if (u) a.href = u;
-    else { a.href = "#download"; a.textContent = "Coming soon"; a.classList.add("soon"); a.title = "Online checkout opens soon."; }
-  });
+  // buy buttons and prices follow the Monthly / Yearly switch (monthly is shown first; Personal is one payment)
+  const buys = [...document.querySelectorAll("[data-buy]")].map(a => [a, a.dataset.buy, a.textContent]);
+  const bill = period => {
+    document.querySelectorAll("[data-m][data-y]").forEach(e => e.textContent = e.dataset[period]);
+    document.querySelectorAll("[data-bill]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.bill === period)));
+    buys.forEach(([a, plan, label]) => {
+      const key = period === "m" && RC.checkout[plan + "Monthly"] !== undefined ? plan + "Monthly" : plan;
+      const u = RC.checkout[key];
+      a.classList.toggle("soon", !u);
+      if (u) { a.href = u; a.textContent = label.startsWith("Coming") ? "Buy now" : label; a.title = ""; }
+      else { a.href = "#download"; a.textContent = "Coming soon"; a.title = "Online checkout opens soon."; }
+    });
+  };
+  document.querySelectorAll("[data-bill]").forEach(b => b.onclick = () => bill(b.dataset.bill));
+  bill("m");
   document.querySelectorAll("[data-email]").forEach(a => {
     if (RC.supportEmail) { a.href = "mailto:" + RC.supportEmail; if (!a.textContent.trim()) a.textContent = RC.supportEmail; }
     else a.replaceWith(document.createTextNode(a.dataset.fallback || "the contact form"));
