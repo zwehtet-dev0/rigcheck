@@ -1,4 +1,4 @@
-// StethPC website settings - edit these, nothing else needs to change.
+// VerdictPC website settings - edit these, nothing else needs to change.
 window.RC = {
   version: "3.6.5",
   // where the installers are downloaded from (public releases)
@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-buy]").forEach(a => {
     const u = RC.checkout[a.dataset.buy];
     if (u) a.href = u;
-    else { a.href = "#download"; a.textContent = "Coming soon - try it free"; a.classList.add("soon"); a.title = "Online checkout opens soon. Download StethPC and start the 14-day Pro trial."; }
+    else { a.href = "#download"; a.textContent = "Coming soon - try it free"; a.classList.add("soon"); a.title = "Online checkout opens soon. Download VerdictPC and start the 14-day Pro trial."; }
   });
   document.querySelectorAll("[data-email]").forEach(a => {
     if (RC.supportEmail) { a.href = "mailto:" + RC.supportEmail; if (!a.textContent.trim()) a.textContent = RC.supportEmail; }
