@@ -1,9 +1,13 @@
 // VerdictPC website settings - edit these, nothing else needs to change.
 window.RC = {
   version: "3.7",
-  // installers (public releases). Empty = the buttons show "Coming soon". Fill in when VerdictPC 3.7 is released:
-  //   https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/<file>
-  download: { windowsSetup: "", windowsPortable: "", mac: "" },
+  // installers (public releases). Empty = the buttons show "Coming soon".
+  // Versioned links: the "latest" release stays on the old app until its users get the update.
+  download: {
+    windowsSetup: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.0/VerdictPC-Setup.exe",
+    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.0/VerdictPC-windows.exe",
+    mac: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.0/VerdictPC-mac.dmg",
+  },
   // checkout links from Dodo Payments (live). Empty = the Buy buttons show "Coming soon".
   checkout: { personal: "", pro: "", technician: "", proMonthly: "", technicianMonthly: "" },
   supportEmail: "support@verdictpc.com",
@@ -42,7 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
     else a.replaceWith(document.createTextNode(a.dataset.fallback || "the contact form"));
   });
   if (!Object.values(RC.checkout).some(Boolean))
-    document.querySelectorAll("[data-buynote]").forEach(e => e.textContent = "Online checkout opens soon. Every Pro feature will be free for 14 days in the app - no card needed.");
+    document.querySelectorAll("[data-buynote]").forEach(e => e.textContent = "Online checkout opens soon. Every Pro feature is free for 14 days in the app - no card needed.");
   // offer the right file for the visitor's computer
   const ua = navigator.userAgent, os = /Windows/i.test(ua) ? "windows" : /Mac OS X|Macintosh/i.test(ua) && !/iPhone|iPad/.test(ua) ? "mac" : null;
   const main = { windows: ["windowsSetup", "Download for Windows"], mac: ["mac", "Download for Mac"] }[os];
