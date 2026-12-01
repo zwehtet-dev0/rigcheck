@@ -1,19 +1,17 @@
 {
-  "version": "3.6.5",
-  "notes": "Safer license activation",
+  "version": "3.7.2",
+  "notes": "RigCheck is now VerdictPC: network tools, bad sector scan, USB tools and licensing fixes",
   "downloads": {
-    "windows": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-Setup.exe",
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/latest/download/RigCheck-mac.dmg"
+    "windows": "https://verdictpc.com/#download",
+    "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.5/RigCheck-mac.dmg",
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.5/RigCheck-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.6.5/RigCheck-windows.exe"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.2/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.2/VerdictPC-windows.exe"
   },
   "sha256": {
-    "mac": "8587ca133959a55d4295f592d2d5b9c71e36fdf996045d99512f4ce3423f310c",
-    "windows_setup": "94f6d87daa2b7465a0dae75b8d390f8eeb106e14106a45c5080200af0d8a2ba3",
-    "windows_portable": "6d76430e145361b8f7ca3ec0e28557e7845be3193fef371a5d487ffd97205a8c"
+    "windows_setup": "a8623fa762178a91adcbc2d9cf07fd20193cced598bf42569c2e1b822d63f4af",
+    "windows_portable": "75731247d10397c7207bef17f434515cd3a7a77d36828634787b4f2958ef3af2"
   },
   "revoked": []
 }
