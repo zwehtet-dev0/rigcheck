@@ -1,17 +1,17 @@
 {
-  "version": "3.7.2",
-  "notes": "RigCheck is now VerdictPC: network tools, bad sector scan, USB tools and licensing fixes",
+  "version": "3.7.3",
+  "notes": "Shop USB sticks get their own license (customer PCs no longer use activations) and licensing fixes",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.2/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.2/VerdictPC-windows.exe"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.3/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.3/VerdictPC-windows.exe"
   },
   "sha256": {
-    "windows_setup": "a8623fa762178a91adcbc2d9cf07fd20193cced598bf42569c2e1b822d63f4af",
-    "windows_portable": "75731247d10397c7207bef17f434515cd3a7a77d36828634787b4f2958ef3af2"
+    "windows_setup": "b3cf0280351d9b74c300a62e8ad3b1e7bd9b1de92a947f34f929789765052bfa",
+    "windows_portable": "8f6f866b8f7efe9b74d238849ca2f01e59f6c572a83142453a606d21054e35bf"
   },
   "revoked": []
 }
