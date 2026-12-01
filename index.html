@@ -19,9 +19,9 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="home.css?v=60">
+<link rel="stylesheet" href="home.css?v=62">
 <script>document.documentElement.classList.add("js")</script>
-<script src="config.js?v=11"></script>
+<script src="config.js?v=12"></script>
 <script src="motion.js?v=42" defer></script>
 </head>
 <body>
@@ -271,6 +271,11 @@
       <a class="small" data-dl="windowsPortable" style="text-align:center">or the portable .exe for a USB stick</a></div>
     <div class="card" data-os="mac"><div class="os">macOS</div><div class="meta">Apple Silicon (M1 - M4). First open: System Settings → Privacy &amp; Security → Open Anyway.</div><a class="btn primary" data-dl="mac">Download .dmg</a></div>
   </div>
+  <details class="sums" id="sums" hidden>
+    <summary>Check your download (SHA-256)</summary>
+    <p>In PowerShell run <code>Get-FileHash .\VerdictPC-Setup.exe</code> (use your file's name) and compare the result.</p>
+    <dl></dl>
+  </details>
 </div></section>
 
 <!-- FAQ -->

@@ -43,6 +43,17 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   document.querySelectorAll("[data-bill]").forEach(b => b.onclick = () => bill(b.dataset.bill));
   bill("m");
+  // checksums of the Windows files, from the update feed - shown only when it describes the same files as the buttons
+  const sums = document.getElementById("sums");
+  if (sums) fetch("latest.json", { cache: "no-cache" }).then(r => r.json()).then(feed => {
+    const rows = [["windows_setup", "windowsSetup", "VerdictPC-Setup.exe"], ["windows_portable", "windowsPortable", "VerdictPC-windows.exe"]]
+      .filter(([f, d]) => feed.files[f] === RC.download[d] && /^[0-9a-f]{64}$/.test(feed.sha256[f]));
+    rows.forEach(([f, , name]) => {
+      const dt = document.createElement("dt"), dd = document.createElement("dd"), code = document.createElement("code");
+      dt.textContent = name; code.textContent = feed.sha256[f]; dd.appendChild(code); sums.querySelector("dl").append(dt, dd);
+    });
+    sums.hidden = !rows.length;
+  }).catch(() => {});
   document.querySelectorAll("[data-email]").forEach(a => {
     if (RC.supportEmail) { a.href = "mailto:" + RC.supportEmail; if (!a.textContent.trim()) a.textContent = RC.supportEmail; }
     else a.replaceWith(document.createTextNode(a.dataset.fallback || "the contact form"));

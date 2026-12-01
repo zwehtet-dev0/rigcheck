@@ -409,3 +409,11 @@ footer a{color:var(--ink3);text-decoration:none}footer a:hover{color:var(--ink)}
 .bill button[aria-pressed="true"]{background:#f4f4f6;color:#111}
 .bill em{font-style:normal;font-size:12px;color:#ff8a1f;margin-left:6px}
 .plan .per{font-size:13px;color:var(--ink3,#9c9ca3);margin:2px 0 6px;min-height:20px}
+
+/* download checksums */
+.sums{max-width:760px;margin:28px auto 0;color:var(--ink3);font-size:13px;text-align:center}
+.sums summary{cursor:pointer;color:var(--ink2)}
+.sums p{margin:12px 0}
+.sums dt{margin-top:10px;color:var(--ink2)}
+.sums dd{margin:2px 0 0;overflow-wrap:anywhere}
+.sums code{font-family:var(--mono);font-size:12px}
