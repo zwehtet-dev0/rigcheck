@@ -20,9 +20,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="home.css?v=62">
+<link rel="stylesheet" href="hero.css?v=4">
 <script>document.documentElement.classList.add("js")</script>
 <script src="config.js?v=13"></script>
 <script src="motion.js?v=42" defer></script>
+<script src="hero.js?v=4" defer></script>
 </head>
 <body>
 <div class="progress"></div>
@@ -36,18 +38,41 @@
 
 <main>
 <!-- HERO -->
-<section class="hero2">
-  <div class="wrap" style="position:relative">
-    <div class="pill"><b>3.7</b> Out now - network tools, bad sector scan and more</div>
-    <h1><span data-split>One app to check,</span><br><span class="grad" data-split data-start="4">fix and prove any PC.</span></h1>
-    <p class="lede">Drive health, stress tests, a plain-English problem solver, cleanup, data recovery, secure erase and branded health reports - everything a PC shop reaches for, in one offline app.</p>
-    <div class="cta"><a class="btn primary big" data-main-dl href="#download">Get VerdictPC</a><a class="btn big" href="#compare">Compare with other tools</a></div>
-    <div class="osline">Windows 10 / 11 &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; No account</div>
-    <div class="stage">
-      <div class="chip c1 parallax" data-parallax="-60"><i>💽</i><div>Drive health<b>96%</b></div></div>
-      <div class="chip c2 parallax" data-parallax="-110"><i>🏅</i><div>Inspection grade<b>A</b></div></div>
-      <div class="chip c3 parallax" data-parallax="-30"><i>🔋</i><div>Battery<b>83% · 312 cycles</b></div></div>
-      <div class="tilt"><img src="img/n-home.webp?v=3" alt="VerdictPC dashboard" width="2000" height="1157"></div>
+<section class="hero2 hx">
+  <canvas aria-hidden="true"></canvas>
+  <div class="hx-grid">
+    <div>
+      <div class="pill"><b>3.7</b> Out now - network tools, bad sector scan and more</div>
+      <h1><span data-split>One app to check, fix and prove</span> <span class="hot" data-split data-start="6">any PC.</span></h1>
+      <p class="lede">Drive health, stress tests, a plain-English problem solver, cleanup, data recovery, secure erase and branded health reports - everything a PC shop reaches for, in one offline app.</p>
+      <div class="cta"><a class="btn primary big" data-main-dl href="#download">Get VerdictPC</a><a class="btn big" href="#compare">Compare with other tools</a></div>
+      <div class="osline">Windows 10 / 11 &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; No account</div>
+    </div>
+    <div>
+      <div class="hx-stage">
+        <div class="hx-device"><div class="hx-screen">
+          <img src="img/n-home.webp?v=3" alt="VerdictPC dashboard" width="2000" height="1157">
+          <img class="dim" src="img/n-home.webp?v=3" alt="" width="2000" height="1157">
+          <div class="hx-line"></div>
+        </div></div>
+        <div class="hx-chip k1"><i></i><div>Drive health<b><span data-up="96">96</span>%</b></div></div>
+        <div class="hx-chip k2"><i></i><div>Battery capacity<b><span data-up="95">95</span>%</b></div></div>
+        <div class="hx-chip k3"><i></i><div>Hardware checks<b><span data-up="30">30</span>+</b></div></div>
+        <div class="hx-wave"></div>
+        <button class="hx-seal" type="button" aria-label="Sample verdict: grade A. Replay the scan" title="Replay the scan">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb35c"/><stop offset="1" stop-color="#f4600c"/></linearGradient>
+              <path id="rp" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0"/></defs>
+            <circle cx="100" cy="100" r="94" fill="url(#sg)" stroke="url(#sg)" stroke-width="10" stroke-dasharray="7 7.3"/>
+            <circle cx="100" cy="100" r="86" fill="#150b04"/>
+            <g class="ring"><text font-family="Inter,system-ui" font-size="14" font-weight="600" fill="#ffc58a"><textPath href="#rp" textLength="450">VERDICTPC · INSPECTED · VERDICTPC · INSPECTED ·</textPath></text></g>
+            <circle cx="100" cy="100" r="58" fill="url(#sg)"/>
+            <text x="100" y="116" text-anchor="middle" font-family="Inter,system-ui" font-size="78" font-weight="600" fill="#170a00">A</text>
+            <text x="100" y="137" text-anchor="middle" font-family="Inter,system-ui" font-size="13" font-weight="600" letter-spacing="3" fill="#170a00">GRADE</text>
+          </svg>
+        </button>
+      </div>
+      <p class="hx-note">Sample check - click the seal to scan again</p>
     </div>
   </div>
   <div class="marquee"><div class="track">
