@@ -4,9 +4,9 @@ window.RC = {
   // installers (public releases). Empty = the buttons show "Coming soon".
   // Versioned links: the "latest" release stays on the old app until its users get the update.
   download: {
-    windowsSetup: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.3/VerdictPC-Setup.exe",
-    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.3/VerdictPC-windows.exe",
-    mac: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.3/VerdictPC-mac.dmg",
+    windowsSetup: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.4/VerdictPC-Setup.exe",
+    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.4/VerdictPC-windows.exe",
+    mac: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.4/VerdictPC-mac.dmg",
   },
   // checkout links from Dodo Payments (live). Empty = the Buy buttons show "Coming soon".
   checkout: { personal: "", pro: "", technician: "", proMonthly: "", technicianMonthly: "" },

@@ -1,17 +1,17 @@
 {
-  "version": "3.7.3",
-  "notes": "Shop USB sticks get their own license (customer PCs no longer use activations) and licensing fixes",
+  "version": "3.7.4",
+  "notes": "VerdictPC folder names for USB sticks, and shop USB stick licensing",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.3/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.3/VerdictPC-windows.exe"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.4/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.4/VerdictPC-windows.exe"
   },
   "sha256": {
-    "windows_setup": "b3cf0280351d9b74c300a62e8ad3b1e7bd9b1de92a947f34f929789765052bfa",
-    "windows_portable": "8f6f866b8f7efe9b74d238849ca2f01e59f6c572a83142453a606d21054e35bf"
+    "windows_setup": "50b9c81f5428c3b7fd0382540af2279361fb8d006c0116fefc877a188dcbe8f5",
+    "windows_portable": "c714d0a0815e85f6f216be1a010784047fe37c012ba39610b6ced10745d0725b"
   },
   "revoked": []
 }
