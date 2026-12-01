@@ -1,17 +1,17 @@
 {
-  "version": "3.7.4",
-  "notes": "VerdictPC folder names for USB sticks, and shop USB stick licensing",
+  "version": "3.7.5",
+  "notes": "Home screen cards line up, and customer lists refresh every time you open them",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.4/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.4/VerdictPC-windows.exe"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.5/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.5/VerdictPC-windows.exe"
   },
   "sha256": {
-    "windows_setup": "50b9c81f5428c3b7fd0382540af2279361fb8d006c0116fefc877a188dcbe8f5",
-    "windows_portable": "c714d0a0815e85f6f216be1a010784047fe37c012ba39610b6ced10745d0725b"
+    "windows_setup": "b6627f01030260931818f27646c523be46847baee058201df86c0b58bc7db1b6",
+    "windows_portable": "6d7eca1486783a2f5588e52e523981fb24b75987ca52a08dd1df46bbeda98945"
   },
   "revoked": []
 }
