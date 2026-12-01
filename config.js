@@ -11,6 +11,8 @@ window.RC = {
   // checkout links from Dodo Payments (live). Empty = the Buy buttons show "Coming soon".
   checkout: { personal: "", pro: "", technician: "", proMonthly: "", technicianMonthly: "" },
   supportEmail: "support@verdictpc.com",
+  // visitor and download-click counts (goatcounter.com). The site code from https://<code>.goatcounter.com; empty = off.
+  goatcounter: "verdictpc",
   // Myanmar customers (mm/ page) - pay with KPay, key arrives by email after you approve
   mm: {
     orderApi: "",            // Google Apps Script web app URL (ends with /exec) - see shop-mm/README.md
@@ -57,4 +59,16 @@ document.addEventListener("DOMContentLoaded", () => {
   if (os) document.querySelectorAll(`[data-os="${os}"]`).forEach(c => c.classList.add("mine"));
   document.querySelectorAll("[data-ver]").forEach(e => e.textContent = RC.version);
   document.querySelectorAll("[data-year]").forEach(e => e.textContent = new Date().getFullYear());
+  if (RC.goatcounter) {
+    // count real download clicks only (a button that just scrolls to #download is not one)
+    document.querySelectorAll("[data-dl], [data-main-dl]").forEach(a => {
+      const file = Object.keys(RC.download).find(k => RC.download[k] && RC.download[k] === a.getAttribute("href"));
+      if (file) a.dataset.goatcounterClick = "download-" + file;
+    });
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://gc.zgo.at/count.js";
+    s.dataset.goatcounter = `https://${RC.goatcounter}.goatcounter.com/count`;
+    document.head.appendChild(s);
+  }
 });
