@@ -1,17 +1,17 @@
 {
-  "version": "3.7.5",
-  "notes": "Home screen cards line up, and customer lists refresh every time you open them",
+  "version": "4.0.0",
+  "notes": "A new, simpler interface with a Start page, icon rail and ask bar; remove threats and scan a folder; save a portable copy straight to a USB stick",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.5/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v3.7.5/VerdictPC-windows.exe"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.0/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.0/VerdictPC-windows.exe"
   },
   "sha256": {
-    "windows_setup": "b6627f01030260931818f27646c523be46847baee058201df86c0b58bc7db1b6",
-    "windows_portable": "6d7eca1486783a2f5588e52e523981fb24b75987ca52a08dd1df46bbeda98945"
+    "windows_setup": "917d2537404c5391181009b5b4a30281b64f07435b6b10cb2035f177dd216485",
+    "windows_portable": "61b972516e8cfb2b0f1a31e081ffd83d86d32062f5e3977567fb539f426ba706"
   },
   "revoked": []
 }
