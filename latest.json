@@ -1,17 +1,17 @@
 {
-  "version": "4.0.0",
-  "notes": "A new, simpler interface with a Start page, icon rail and ask bar; remove threats and scan a folder; save a portable copy straight to a USB stick",
+  "version": "4.0.1",
+  "notes": "Fix: hover labels and ask-bar results are solid, so page text no longer shows through",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.0/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.0/VerdictPC-windows.exe"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.1/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.1/VerdictPC-windows.exe"
   },
   "sha256": {
-    "windows_setup": "917d2537404c5391181009b5b4a30281b64f07435b6b10cb2035f177dd216485",
-    "windows_portable": "61b972516e8cfb2b0f1a31e081ffd83d86d32062f5e3977567fb539f426ba706"
+    "windows_setup": "97ff0ff0264b2c4bda7697c1ab8233ea9fc024d105849543b7fb95076c87d554",
+    "windows_portable": "b33914cf7a0d6566b70678641c36e7ec6a43a76b43a917825831ad19a51dfdff"
   },
   "revoked": []
 }
