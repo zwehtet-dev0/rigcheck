@@ -1,0 +1,10 @@
+/* 4.0 section */
+.v4g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:8px}
+.v4g figure{margin:0}
+.v4g .frame{padding:8px}
+.v4g figcaption{margin-top:16px}
+.v4g figcaption b{display:block;font-size:18px;letter-spacing:-.01em;color:var(--ink)}
+.v4g figcaption span{display:block;margin-top:6px;color:var(--muted);font-size:15px;line-height:1.5}
+.v4more{max-width:860px;margin:34px auto 0}
+.v4more .ticks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
+@media (max-width:900px){.v4g{grid-template-columns:1fr}.v4more .ticks{grid-template-columns:1fr}}
