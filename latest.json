@@ -1,17 +1,19 @@
 {
-  "version": "4.0.2",
-  "notes": "Secure erase: added Quick erase (removes partitions and formats - seconds), now the default. Slower 1/2/3-pass methods show their time before you start.",
+  "version": "4.0.3",
+  "notes": "Quick erase now says clearly that it is not a secure erase. Mac in-app updates work again. Update banner layout fixed.",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.2/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.2/VerdictPC-windows.exe"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-windows.exe",
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-mac-update.dmg"
   },
   "sha256": {
-    "windows_setup": "c8179f6b2f48e716c0e853e1faacae2395af75318a3c14eb91163e951eab61c0",
-    "windows_portable": "cabfc6b4ceb3742665c5a4fa348bacfe3dba476b56f4e293658ba17e7cad867c"
+    "windows_setup": "9cda652b77703c2ec4662044f0d5ad153309acff75f9a35c059339e74b355b9d",
+    "windows_portable": "ad49b18ee8354667fa03eec613c07e827430783cdfdb8ea608ef2c0b68a3315f",
+    "mac": "e655453dd67a2152af096fdc4f7533297119cd5b02e44b716dcb70287a1adc4c"
   },
   "revoked": []
 }
