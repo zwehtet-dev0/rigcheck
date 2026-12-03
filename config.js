@@ -1,12 +1,12 @@
 // VerdictPC website settings - edit these, nothing else needs to change.
 window.RC = {
-  version: "3.7",
+  version: "4.2",
   // installers (public releases). Empty = the buttons show "Coming soon".
   // Versioned links: the "latest" release stays on the old app until its users get the update.
   download: {
-    windowsSetup: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-Setup.exe",
-    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-windows.exe",
-    mac: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-mac.dmg",
+    windowsSetup: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-Setup.exe",
+    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-windows.exe",
+    mac: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-mac.dmg",
   },
   // checkout links from Dodo Payments (live). Empty = the Buy buttons show "Coming soon".
   checkout: { personal: "", pro: "", technician: "", proMonthly: "", technicianMonthly: "" },
@@ -18,7 +18,7 @@ window.RC = {
     orderApi: "",            // Google Apps Script web app URL (ends with /exec) - see shop-mm/README.md
     kpayName: "",            // KPay account name, e.g. "Your Name"
     kpayPhone: "",           // KPay phone number, e.g. "09 xxx xxx xxx"
-    prices: { personal: 35000, pro: 90000, technician: 180000 },
+    prices: { pro1m: 9000, pro1y: 99000 },
   },
 };
 

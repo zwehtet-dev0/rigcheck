@@ -1,19 +1,19 @@
 {
-  "version": "4.0.3",
-  "notes": "Quick erase now says clearly that it is not a secure erase. Mac in-app updates work again. Update banner layout fixed.",
+  "version": "4.2.0",
+  "notes": "New: Background watch and Game Boost (Pro). Plans are now Free, Pro, Ultra and AI.",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-windows.exe",
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.3/VerdictPC-mac-update.dmg"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-windows.exe",
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-mac-update.dmg"
   },
   "sha256": {
-    "windows_setup": "9cda652b77703c2ec4662044f0d5ad153309acff75f9a35c059339e74b355b9d",
-    "windows_portable": "ad49b18ee8354667fa03eec613c07e827430783cdfdb8ea608ef2c0b68a3315f",
-    "mac": "e655453dd67a2152af096fdc4f7533297119cd5b02e44b716dcb70287a1adc4c"
+    "windows_setup": "7e02284403769dfa43c568d119525e1a0a6e0860fcb30b5250d1da3e494806b5",
+    "windows_portable": "078dc66da2125018c8cc614a9bcff5055fbf89c888bdd166a4ec045347612e92",
+    "mac": "e0baf8350f01cf65c9f7e0750add233bacfafed0f077f6112a13b1834b472c7c"
   },
   "revoked": []
 }
