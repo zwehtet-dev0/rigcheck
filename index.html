@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="home.css?v=63">
 <link rel="stylesheet" href="hero.css?v=4"><link rel="stylesheet" href="v4.css?v=1">
 <script>document.documentElement.classList.add("js")</script>
-<script src="config.js?v=17"></script>
+<script src="config.js?v=18"></script>
 <script src="motion.js?v=42" defer></script>
 <script src="hero.js?v=4" defer></script>
 </head>
@@ -259,7 +259,41 @@
       <li><b>Turn off and restore</b> puts the power plan and priority back</li>
       <li>How much faster a game gets depends on the PC</li>
     </ul></div>
-  <div class="frame rv r"><img src="img/v42-game.png" alt="Game Boost screen (sample data)" width="2000" height="1280" loading="lazy"></div>
+  <div class="gbx rv r" id="gbx">
+    <style>
+      .gbx{border:1px solid var(--line);border-radius:22px;padding:28px 22px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.008))}
+      .gbx-ring{position:relative;width:180px;height:180px;margin:0 auto 20px;display:grid;place-items:center}
+      .gbx-ring i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 225deg,#ffb35c,#ff8a1f 270deg,transparent 0);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 12px),#000 calc(100% - 11px));mask:radial-gradient(farthest-side,transparent calc(100% - 12px),#000 calc(100% - 11px))}
+      .gbx.run .gbx-ring i{animation:gbxspin .8s linear infinite}
+      .gbx.done .gbx-ring{filter:drop-shadow(0 0 22px rgba(255,138,31,.75))}
+      .gbx-ring b{font-size:24px;color:#ffb35c}
+      .gbx button{cursor:pointer;border:0;border-radius:999px;padding:16px 30px;font:700 16px inherit;font-family:inherit;color:#170a00;background:linear-gradient(135deg,#ffb35c,#ff8a1f);transition:transform .15s}
+      .gbx button:active{transform:scale(.95)}
+      .gbx ul{list-style:none;margin:20px auto 12px;padding:0;max-width:300px;text-align:left}
+      .gbx li{display:flex;gap:10px;padding:8px 0;opacity:.35;transition:opacity .3s,transform .3s;transform:translateX(-6px)}
+      .gbx li::before{content:"\2713";color:#ff8a1f;font-weight:700}
+      .gbx li.on{opacity:1;transform:none}
+      .gbx small{opacity:.6}
+      @keyframes gbxspin{to{transform:rotate(360deg)}}
+      @media (prefers-reduced-motion:reduce){.gbx.run .gbx-ring i{animation:none}.gbx li{transition:none}}
+    </style>
+    <div class="gbx-ring"><i></i><b aria-live="polite">Ready</b></div>
+    <button type="button">Start Game Boost</button>
+    <ul><li>High performance power plan</li><li>Ticked background apps closed</li><li>Game gets higher priority</li></ul>
+    <small>Demo animation - your computer is not changed</small>
+    <script>
+    (() => {
+      const box = document.getElementById("gbx"), word = box.querySelector("b"), btn = box.querySelector("button"), items = box.querySelectorAll("li");
+      let timers = [], seen = false;
+      const reset = () => { timers.forEach(clearTimeout); timers = []; box.classList.remove("run","done"); items.forEach(x => x.classList.remove("on")); word.textContent = "Ready"; btn.textContent = "Start Game Boost"; };
+      const run = () => { reset(); box.classList.add("run"); word.textContent = "Boosting"; btn.textContent = "Starting...";
+        items.forEach((x, i) => timers.push(setTimeout(() => x.classList.add("on"), 700 + i * 700)));
+        timers.push(setTimeout(() => { box.classList.remove("run"); box.classList.add("done"); word.textContent = "Boost on"; btn.textContent = "Play again"; }, 2900)); };
+      btn.onclick = run;
+      if ("IntersectionObserver" in window) new IntersectionObserver((e, o) => { if (e[0].isIntersecting && !seen) { seen = true; run(); o.disconnect(); } }, {threshold: .5}).observe(box);
+    })();
+    </script>
+  </div>
 </div></section>
 
 <!-- ERASE + RECOVERY -->
@@ -301,8 +335,7 @@
   <div class="sec-head center"><span class="eyebrow rv">Download</span><h2 class="rv">Download VerdictPC <span data-ver>3.7</span>. Free.</h2>
     <p class="lede rv">No account needed. Windows may say "Windows protected your PC" the first time - click <b>More info → Run anyway</b>. On Mac, use <b>Open Anyway</b> in Privacy &amp; Security (<a href="install.html">install guide</a>).</p></div>
   <div class="dl" data-stagger>
-    <div class="card" data-os="windows"><div class="os">Windows <span class="badge">RECOMMENDED</span></div><div class="meta">Installer for Windows 10 and 11 (64-bit). Updates itself from inside the app.</div><a class="btn primary" data-dl="windowsSetup">Download installer</a>
-      <a class="small" data-dl="windowsPortable" style="text-align:center">or the portable .exe for a USB stick</a></div>
+    <div class="card" data-os="windows"><div class="os">Windows <span class="badge">RECOMMENDED</span></div><div class="meta">Installer for Windows 10 and 11 (64-bit). Updates itself from inside the app.</div><a class="btn primary" data-dl="windowsSetup">Download installer</a></div>
     <div class="card" data-os="mac"><div class="os">macOS</div><div class="meta">Apple Silicon (M1 - M4). First open: System Settings → Privacy &amp; Security → Open Anyway.</div><a class="btn primary" data-dl="mac">Download .dmg</a></div>
   </div>
   <details class="sums" id="sums" hidden>

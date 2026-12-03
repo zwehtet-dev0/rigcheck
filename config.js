@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // checksums of the Windows files, from the update feed - shown only when it describes the same files as the buttons
   const sums = document.getElementById("sums");
   if (sums) fetch("latest.json", { cache: "no-cache" }).then(r => r.json()).then(feed => {
-    const rows = [["windows_setup", "windowsSetup", "VerdictPC-Setup.exe"], ["windows_portable", "windowsPortable", "VerdictPC-windows.exe"]]
+    const rows = [["windows_setup", "windowsSetup", "VerdictPC-Setup.exe"]]
       .filter(([f, d]) => feed.files[f] === RC.download[d] && /^[0-9a-f]{64}$/.test(feed.sha256[f]));
     rows.forEach(([f, , name]) => {
       const dt = document.createElement("dt"), dd = document.createElement("dd"), code = document.createElement("code");
