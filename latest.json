@@ -1,17 +1,17 @@
 {
-  "version": "4.0.1",
-  "notes": "Fix: hover labels and ask-bar results are solid, so page text no longer shows through",
+  "version": "4.0.2",
+  "notes": "Secure erase: added Quick erase (removes partitions and formats - seconds), now the default. Slower 1/2/3-pass methods show their time before you start.",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.1/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.1/VerdictPC-windows.exe"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.2/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.0.2/VerdictPC-windows.exe"
   },
   "sha256": {
-    "windows_setup": "97ff0ff0264b2c4bda7697c1ab8233ea9fc024d105849543b7fb95076c87d554",
-    "windows_portable": "b33914cf7a0d6566b70678641c36e7ec6a43a76b43a917825831ad19a51dfdff"
+    "windows_setup": "c8179f6b2f48e716c0e853e1faacae2395af75318a3c14eb91163e951eab61c0",
+    "windows_portable": "cabfc6b4ceb3742665c5a4fa348bacfe3dba476b56f4e293658ba17e7cad867c"
   },
   "revoked": []
 }
