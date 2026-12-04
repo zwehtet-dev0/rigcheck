@@ -1,19 +1,19 @@
 {
-  "version": "4.2.0",
-  "notes": "New: Background watch and Game Boost (Pro). Plans are now Free, Pro, Ultra and AI.",
+  "version": "4.2.1",
+  "notes": "Smoother start-up and a clearer tab bar.",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-windows.exe",
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.0/VerdictPC-mac-update.dmg"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.1/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.1/VerdictPC-windows.exe",
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.1/VerdictPC-mac-update.dmg"
   },
   "sha256": {
-    "windows_setup": "7e02284403769dfa43c568d119525e1a0a6e0860fcb30b5250d1da3e494806b5",
-    "windows_portable": "078dc66da2125018c8cc614a9bcff5055fbf89c888bdd166a4ec045347612e92",
-    "mac": "e0baf8350f01cf65c9f7e0750add233bacfafed0f077f6112a13b1834b472c7c"
+    "windows_setup": "dd747bedc1a3835de53a88798aff6a075c606693f022abc078d6432050b8f431",
+    "windows_portable": "263f22b7551ada1c212bc34b21e1345cd75da691c670cb7316392a19fd856dba",
+    "mac": "a28b52679136aa8497d298353f0f735a86d22a736b39deef9cd931d2a5bd92f9"
   },
   "revoked": []
 }
