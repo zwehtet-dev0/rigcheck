@@ -1,19 +1,19 @@
 {
-  "version": "4.2.2",
-  "notes": "Newest erase certificates first; erased drives are named VERDICTPC.",
+  "version": "4.2.3",
+  "notes": "Buy VerdictPC Pro online: website license keys activate in the app.",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.2/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.2/VerdictPC-windows.exe",
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.2/VerdictPC-mac-update.dmg"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-windows.exe",
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-mac-update.dmg"
   },
   "sha256": {
-    "windows_setup": "40e36ce303167ae0f1f6435a11e1c7f7ce3cdbe739604d68c39cc47622a8a946",
-    "windows_portable": "f20024d5cc5b909f2167f94bae828e16c016ba0bd43a6fb4d624142eaf52f5ce",
-    "mac": "aaebe55fca3a590d505a1758e9eb6d123e605b97c84011baa3444f13d6bf5902"
+    "windows_setup": "552ac842a3d6bdea46ac22e46fe5a8bee45fce47b4425740e42e71e569bff131",
+    "windows_portable": "bb991d524427113581696a947123b9ae0dd62f99cabeda5650cdf5c8b4a96a97",
+    "mac": "d4754e5c16346974ff90384d9aebd1ce05f10b17612ef8505c58891f7975bdcf"
   },
   "revoked": []
 }

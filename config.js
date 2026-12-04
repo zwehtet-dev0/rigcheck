@@ -4,12 +4,12 @@ window.RC = {
   // installers (public releases). Empty = the buttons show "Coming soon".
   // Versioned links: the "latest" release stays on the old app until its users get the update.
   download: {
-    windowsSetup: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.2/VerdictPC-Setup.exe",
-    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.2/VerdictPC-windows.exe",
-    mac: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.2/VerdictPC-mac.dmg",
+    windowsSetup: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-Setup.exe",
+    windowsPortable: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-windows.exe",
+    mac: "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-mac.dmg",
   },
   // checkout links from Dodo Payments (live). Empty = the Buy buttons show "Coming soon".
-  checkout: { personal: "", pro: "", technician: "", proMonthly: "", technicianMonthly: "" },
+  checkout: { personal: "", pro: "https://checkout.dodopayments.com/buy/pdt_0NtMvuFOTiayUeklrCPRt?quantity=1", technician: "", proMonthly: "https://checkout.dodopayments.com/buy/pdt_0NtMvkck45N656XalXw9I?quantity=1", technicianMonthly: "" },
   supportEmail: "support@verdictpc.com",
   // visitor and download-click counts (goatcounter.com). The site code from https://<code>.goatcounter.com; empty = off.
   goatcounter: "verdictpc",
