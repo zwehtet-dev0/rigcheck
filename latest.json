@@ -1,19 +1,19 @@
 {
-  "version": "4.2.3",
-  "notes": "Buy VerdictPC Pro online: website license keys activate in the app.",
+  "version": "4.3.0",
+  "notes": "New: search box answers, desktop widget and many daily tools (PDF, photos, backup, send to phone and more).",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-windows.exe",
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.2.3/VerdictPC-mac-update.dmg"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.3.0/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.3.0/VerdictPC-windows.exe",
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.3.0/VerdictPC-mac-update.dmg"
   },
   "sha256": {
-    "windows_setup": "552ac842a3d6bdea46ac22e46fe5a8bee45fce47b4425740e42e71e569bff131",
-    "windows_portable": "bb991d524427113581696a947123b9ae0dd62f99cabeda5650cdf5c8b4a96a97",
-    "mac": "d4754e5c16346974ff90384d9aebd1ce05f10b17612ef8505c58891f7975bdcf"
+    "windows_setup": "81b7e7c48ca65dc50f195f859d7846d60f71c727aaca6203232289aa70b6494c",
+    "windows_portable": "19c25aaf81e9ada12becbaecb3b40647b0123e326cb80715299c725cdebc497e",
+    "mac": "5f9c32c406b271f26b5eb34828abaed6b94ba5059884d56390ced4af341d78c1"
   },
   "revoked": []
 }
