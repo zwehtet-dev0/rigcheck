@@ -1,14 +1,14 @@
 {
-  "version": "4.3.1",
-  "notes": "Widget: small V circle and style settings; fixed on Windows. Lighter Game Boost.",
+  "version": "4.4.0",
+  "notes": "New side panel, Remote connect (RDP and SSH), lighter animations.",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.3.1/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.3.1/VerdictPC-windows.exe",
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.3.1/VerdictPC-mac-update.dmg"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.0/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.0/VerdictPC-windows.exe",
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.0/VerdictPC-mac-update.dmg"
   },
   "sha256": {
     "windows_setup": "76247df57755d59de4288410b41551bcbb597995a6bdff6f4ddaa1ec13e50a71",
