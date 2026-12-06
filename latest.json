@@ -11,9 +11,9 @@
     "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.0/VerdictPC-mac-update.dmg"
   },
   "sha256": {
-    "windows_setup": "76247df57755d59de4288410b41551bcbb597995a6bdff6f4ddaa1ec13e50a71",
-    "windows_portable": "8b42e91afb60da34afd2fa8e9b0fd5e3a15ab16d1dee846db8e566c63c594a74",
-    "mac": "43830206024b1a7fc5547814f8b2f416e8e9b435c59fd5564fae776a851e5d44"
+    "windows_setup": "5202dff471a0959619dcbab7a19d43f61c0046180e7547a0ea2829c967c9be9f",
+    "windows_portable": "45c3d7816b6f15939168306fb156ddb12618b6da174c36dbef587b1c4bb725a7",
+    "mac": "ec764ce004b714a38eab44305982834ae2b87e68c96956444e893f51a9148d7a"
   },
   "revoked": []
 }
