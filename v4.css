@@ -8,3 +8,25 @@
 .v4more{max-width:860px;margin:34px auto 0}
 .v4more .ticks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
 @media (max-width:900px){.v4g{grid-template-columns:1fr}.v4more .ticks{grid-template-columns:1fr}}
+
+.sc{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:start;margin-top:12px}
+.sc-tabs{display:grid;gap:6px}
+.sc-tab{all:unset;box-sizing:border-box;cursor:pointer;position:relative;padding:14px 18px;border-radius:14px;border:1px solid transparent;color:var(--muted);transition:background .3s,border-color .3s,color .3s;overflow:hidden}
+.sc-tab b{display:block;font-size:17px;letter-spacing:-.01em;color:var(--text)}
+.sc-tab span{display:block;max-height:0;opacity:0;font-size:14.5px;line-height:1.5;transition:max-height .45s ease,opacity .35s ease,margin .45s}
+.sc-tab.on{background:rgba(255,255,255,.05);border-color:var(--line2)}
+.sc-tab.on span{max-height:120px;opacity:1;margin-top:6px}
+.sc-tab:not(.on) b{color:var(--muted)}
+.sc-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sc-tab i{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.sc-tab.on i{animation:scbar var(--d,0ms) linear forwards}
+@keyframes scbar{to{width:100%}}
+.sc-shot{position:relative;padding:8px;aspect-ratio:2000/1156;perspective:1400px}
+.sc-shot img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-fit:cover;border-radius:10px;opacity:0;transform:rotateY(-28deg) translateX(60px) scale(.92);filter:blur(6px);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.7,.2,1),filter .7s ease;pointer-events:none}
+.sc-shot img.on{opacity:1;transform:none;filter:none}
+.sc-shot img.out{opacity:0;transform:rotateY(28deg) translateX(-60px) scale(.92);filter:blur(6px)}
+.sc-more{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;max-width:900px;margin:34px auto 0}
+.sc-more em{font-style:normal;color:var(--faint);font-size:14px;margin-right:6px}
+.sc-more span{padding:7px 14px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);font-size:14px}
+@media (max-width:900px){.sc{grid-template-columns:1fr}.sc-shot{order:-1}}
+@media (prefers-reduced-motion:reduce){.sc-shot img,.sc-tab span{transition:none}.sc-tab.on i{animation:none;width:100%}}
