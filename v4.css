@@ -30,3 +30,16 @@
 .sc-more span{padding:7px 14px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);font-size:14px}
 @media (max-width:900px){.sc{grid-template-columns:1fr}.sc-shot{order:-1}}
 @media (prefers-reduced-motion:reduce){.sc-shot img,.sc-tab span{transition:none}.sc-tab.on i{animation:none;width:100%}}
+
+/* headline font + motion (Sellbird-style: big, tight, calm) */
+.statement p,.hd{font-family:"Inter Tight","Inter",system-ui,sans-serif;font-weight:600;letter-spacing:-.045em;line-height:1.08}
+.statement p{font-size:clamp(32px,4.6vw,60px);max-width:1000px}
+.hd{font-size:clamp(36px,5vw,64px);background:none!important;-webkit-text-fill-color:#f4f5f7!important;color:#f4f5f7!important}
+.hd .muted{-webkit-text-fill-color:#8b909b!important}
+.statement .sw{display:inline-block;will-change:transform,opacity,filter}
+.statement .sw.hl{color:#ff9a4d}
+.hd .hw{display:inline-block;opacity:0;transform:translateY(.4em);filter:blur(6px)}
+.hd.go .hw{animation:hwin .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*60ms)}
+@keyframes hwin{to{opacity:1;transform:none;filter:blur(0)}}
+.hd .muted{color:#8b909b;font-weight:500}
+@media (prefers-reduced-motion:reduce){.hd .hw{opacity:1;transform:none;filter:none;animation:none}}

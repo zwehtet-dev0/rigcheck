@@ -48,7 +48,7 @@
   // statement: words light up one by one
   const words = [];
   $$("[data-scrub-words]").forEach(el => {
-    el.innerHTML = el.textContent.trim().split(/\s+/).map(w => `<span class="sw">${w}</span>`).join(" ");
+    el.innerHTML = el.textContent.trim().split(/\s+/).map(w => `<span class="sw${/^(VerdictPC|wrong|do,)/.test(w) ? " hl" : ""}">${w}</span>`).join(" ");
     words.push([el, [...el.querySelectorAll(".sw")]]);
   });
   // stacked carousel: middle card in front, turns every few seconds; arrows, dots, swipe; hover pauses
@@ -106,7 +106,8 @@
   const narrow = matchMedia("(max-width: 860px)");
   const scrub = () => {
     words.forEach(([el, ws]) => { const p = reduce ? 1 : prog(el, 0.85, 0.35), n = p * ws.length;
-      ws.forEach((w, i) => w.style.opacity = (0.16 + 0.84 * Math.min(1, Math.max(0, n - i))).toFixed(2)); });
+      ws.forEach((w, i) => { const t = Math.min(1, Math.max(0, n - i)); w.style.opacity = (0.16 + 0.84 * t).toFixed(2);
+        if (!reduce) { w.style.transform = `translateY(${((1 - t) * 14).toFixed(1)}px)`; w.style.filter = t < 1 ? `blur(${((1 - t) * 4).toFixed(1)}px)` : ""; } }); });
     ticks.forEach(([ul, li]) => { const p = reduce ? 1 : prog(ul, 0.85, 0.4); li.forEach((x, i) => x.classList.toggle("on", p * li.length > i + 0.2)); });
     ba.forEach(([box, rows]) => { const p = reduce ? 1 : prog(box, 0.8, 0.3), e = 1 - Math.pow(1 - p, 3);
       box.classList.toggle("done", p >= 1);

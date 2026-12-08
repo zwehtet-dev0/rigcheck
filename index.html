@@ -19,7 +19,7 @@
 <link rel="icon" href="favicon.png?v=5">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="home.css?v=63">
 <style>
 .sale{position:relative;z-index:60;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px;padding:10px 16px;background:linear-gradient(90deg,#ff5a1f,#ff8a1f);color:#1a0b00;font-size:14px;font-weight:600;text-align:center}
@@ -31,10 +31,10 @@
 .saleBox p{color:var(--muted,rgba(255,255,255,.7));line-height:1.55}
 .saleBox code{font:700 15px ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(255,138,31,.2);padding:4px 10px;border-radius:7px;color:#ffb36b}
 </style>
-<link rel="stylesheet" href="hero.css?v=4"><link rel="stylesheet" href="v4.css?v=3">
+<link rel="stylesheet" href="hero.css?v=4"><link rel="stylesheet" href="v4.css?v=5">
 <script>document.documentElement.classList.add("js")</script>
 <script src="config.js?v=25"></script>
-<script src="motion.js?v=42" defer></script>
+<script src="motion.js?v=43" defer></script>
 <script src="hero.js?v=4" defer></script>
 </head>
 <body>
@@ -108,7 +108,7 @@
 
 <!-- BENTO FEATURES -->
 <section id="new" style="padding-top:20px"><div class="wrap">
-  <div class="sec-head center"><span class="eyebrow rv">What is new</span><h2 class="rv">A simpler VerdictPC.<br><span class="muted">Pick a goal. It runs the right checks.</span></h2></div>
+  <div class="sec-head center"><span class="eyebrow rv">What is new</span><h2 class="rv hd" data-hd>A simpler VerdictPC.<br><span class="muted">Pick a goal. It runs the right checks.</span></h2></div>
   <div class="sc" data-sc>
     <div class="sc-tabs" role="tablist"><button class="sc-tab on" data-i="0" role="tab"><b>Start with a goal</b><span>Check this computer, something is wrong, buying used, free up space or recover files. No hunting through menus.</span><i></i></button><button class="sc-tab" data-i="1" role="tab"><b>One side panel</b><span>Every tool in one list, with search. Type a sum, a unit or an amount of money and get the answer.</span><i></i></button><button class="sc-tab" data-i="2" role="tab"><b>Reach your other computers</b><span>Save your computers and open Remote Desktop (RDP) or SSH in one click. Find them on your network.</span><i></i></button><button class="sc-tab" data-i="3" role="tab"><b>PDFs and photos</b><span>Merge, split, watermark and sign PDFs. Remove hidden location details from photos before you share them.</span><i></i></button><button class="sc-tab" data-i="4" role="tab"><b>Small jobs, done</b><span>Keep the PC awake, send files to your phone, clean copied links.</span><i></i></button><button class="sc-tab" data-i="5" role="tab"><b>Wi-Fi and network</b><span>Fix no internet, check signal and channels, see who is connected.</span><i></i></button></div>
     <div class="sc-shot frame"><img class="on" src="img/v44-start.webp?v=1" alt="Start page with goals" width="2000" height="1156"><img class="" src="img/v44-sidebar.webp?v=1" alt="Side panel with every tool" width="2000" height="1156" loading="lazy"><img class="" src="img/v44-remote.webp?v=1" alt="Remote connect page" width="2000" height="1156" loading="lazy"><img class="" src="img/v44-docs.webp?v=1" alt="PDF and photo tools" width="2000" height="1156" loading="lazy"><img class="" src="img/v44-daily.webp?v=1" alt="Quick tools" width="2000" height="1156" loading="lazy"><img class="" src="img/v44-wifi.webp?v=1" alt="Wi-Fi tools" width="2000" height="1156" loading="lazy"></div>
@@ -387,5 +387,15 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0
 document.querySelectorAll(".cmp tbody tr").forEach((r, k) => r.style.setProperty("--k", k));
 </script>
 <script>document.getElementById("saleCopy").addEventListener("click",function(){var b=this,t="FIRST20";(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var i=document.createElement("input");i.value=t;document.body.appendChild(i);i.select();try{document.execCommand("copy")}catch(e){}i.remove()}).finally(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy code"},1800)})})</script>
+<script>
+(function(){var h=document.querySelector("[data-hd]");if(!h)return;var k=0;
+function split(n){[].slice.call(n.childNodes).forEach(function(c){
+ if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(" "));return}
+  var s=document.createElement("span");s.className="hw";s.style.setProperty("--i",k++);s.textContent=t;f.appendChild(s)});c.replaceWith(f)}
+ else if(c.nodeType===1&&c.tagName!=="BR")split(c)})}
+split(h);
+if(!("IntersectionObserver"in window)){h.classList.add("go");return}
+new IntersectionObserver(function(e,o){if(e[0].isIntersecting){h.classList.add("go");o.disconnect()}},{threshold:.4}).observe(h)})();
+</script>
 </body>
 </html>
