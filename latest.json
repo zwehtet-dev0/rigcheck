@@ -1,19 +1,20 @@
 {
-  "version": "4.4.0",
-  "notes": "New side panel, Remote connect (RDP and SSH), lighter animations.",
+  "version": "4.4.1",
+  "notes": "Safer updates: VerdictPC now checks a digital signature before installing an update.",
   "downloads": {
     "windows": "https://verdictpc.com/#download",
     "mac": "https://verdictpc.com/#download"
   },
   "files": {
-    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.0/VerdictPC-Setup.exe",
-    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.0/VerdictPC-windows.exe",
-    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.0/VerdictPC-mac-update.dmg"
+    "windows_setup": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.1/VerdictPC-Setup.exe",
+    "windows_portable": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.1/VerdictPC-windows.exe",
+    "mac": "https://github.com/zwehtet-dev0/rigcheck/releases/download/v4.4.1/VerdictPC-mac-update.dmg"
   },
   "sha256": {
-    "windows_setup": "5202dff471a0959619dcbab7a19d43f61c0046180e7547a0ea2829c967c9be9f",
-    "windows_portable": "45c3d7816b6f15939168306fb156ddb12618b6da174c36dbef587b1c4bb725a7",
-    "mac": "ec764ce004b714a38eab44305982834ae2b87e68c96956444e893f51a9148d7a"
+    "windows_setup": "7f142909ddf7b9c510d7c7a68693d1baac8e0b0aaca7bd9caae92f7f2c8616d3",
+    "windows_portable": "e4e709fb9d5a76e62a9f7778e226e9645bb93351fa90a53d5465d9355c56521c",
+    "mac": "3227881e3618e51145c37ecb5fdebc06cd98fcfc4c747ca3828c9036dfc64a42"
   },
-  "revoked": []
+  "revoked": [],
+  "sig": "gS9qN1pqgUKTlyq2XUi8ebp3-xTXgm18bKE21AcVw24yOdUX9qHccflMfcz_jIMrcag9c07jv-Dh7iypOfG-Cg"
 }
